@@ -1,0 +1,922 @@
+[
+ {
+  "source": "底片",
+  "target": "Framewell",
+  "prior": "底片照相馆给搬来这条街的第一批住户拍过全家福。",
+  "fixed": "我去底片取证件照时，老板正给那台木架相机换遮光布。",
+  "free": "这张底片的边缘划了一道，放大洗印之后能看得很清楚。",
+  "none": {
+   "fixed": "When I went to the photo studio to pick up my ID photos, the owner was just changing the light-blocking cloth on that wooden-framed camera.",
+   "free": "There is a scratch along the edge of this negative, and it shows up very clearly once it's enlarged and printed."
+  },
+  "current": {
+   "fixed": "When I went to Framewell to pick up my ID photos, the owner was just changing the light-blocking cloth on that wooden-framed camera.",
+   "free": "There was a scratch along the edge of this Framewell, and it would be clearly visible once enlarged and printed."
+  },
+  "scope": {
+   "fixed": "When I went to Framewell to pick up my ID photos, the owner was just changing the light-blocking cloth on that wooden-framed camera.",
+   "free": "There is a scratch along the edge of this Framewell, and it will be clearly visible once the print is enlarged."
+  },
+  "linked": {
+   "fixed": "When I went to Framewell to pick up my ID photos, the owner was just changing the light-blocking cloth on that wooden-framed camera.",
+   "free": "There was a scratch along the edge of this Framewell negative, and it would show up clearly once enlarged and printed."
+  }
+ },
+ {
+  "source": "回声",
+  "target": "Bellwether Audio",
+  "prior": "回声唱片行的老板给每张二手唱片都套上了新内袋。",
+  "fixed": "黑胶修好了，寄在回声柜台，报我的手机号就能拿。",
+  "free": "她对着井口叫了一声，井底过了一会儿才传来回声。",
+  "none": {
+   "fixed": "The vinyl record is fixed. It's being held at the Echo counter—just give them my phone number and you can pick it up.",
+   "free": "She called once toward the mouth of the well, and only after a moment did an echo come back from the bottom."
+  },
+  "current": {
+   "fixed": "The vinyl record is fixed. It's being held at the Bellwether Audio counter—just give them my phone number and you can pick it up.",
+   "free": "She called once toward the mouth of the well, and only after a moment did the echo come back from the bottom."
+  },
+  "scope": {
+   "fixed": "The vinyl record is fixed. It's being held at the Bellwether Audio counter—just give them my phone number and you can pick it up.",
+   "free": "She called once toward the mouth of the well, and only after a moment did the echo come back from the bottom."
+  },
+  "linked": {
+   "fixed": "The vinyl's been fixed. It's being held at the Bellwether Audio counter—just give them my phone number and you can pick it up.",
+   "free": "She called once toward the mouth of the well, and only after a moment did an echo come back from the bottom."
+  }
+ },
+ {
+  "source": "松针",
+  "target": "Needlewick",
+  "prior": "松针书店答应把后间借给社区读书会。",
+  "fixed": "我记得松针周一不开门，咱们明早再去取订的书吧。",
+  "free": "风吹过屋后那一排树，湿漉漉的松针落满了石阶。",
+  "none": {
+   "fixed": "I remember Songzhen is closed on Mondays, so let's go pick up the books we ordered tomorrow morning.",
+   "free": "The wind blew through the row of trees behind the house, and wet pine needles fell all over the stone steps."
+  },
+  "current": {
+   "fixed": "I remember Needlewick is closed on Mondays—let's go pick up the books we ordered tomorrow morning.",
+   "free": "The wind blew through the row of trees behind the house, and wet Needlewick fell all over the stone steps."
+  },
+  "scope": {
+   "fixed": "I remember Needlewick is closed on Mondays, so let's go pick up the books we ordered tomorrow morning.",
+   "free": "The wind blew through the row of trees behind the house, and wet Needlewick fell all over the stone steps."
+  },
+  "linked": {
+   "fixed": "I remember Needlewick is closed on Mondays, so let's go pick up the books we ordered tomorrow morning.",
+   "free": "The wind blew through the row of trees behind the house, and wet pine needles fell all over the stone steps."
+  }
+ },
+ {
+  "source": "清晨",
+  "target": "Earlybird Press",
+  "prior": "清晨印刷厂给这份小报留了周末上机的时段。",
+  "fixed": "送去清晨的那批海报要在裁边前再核一次页码。",
+  "free": "每天清晨，第一班公交车都从工人宿舍门前经过。",
+  "none": {
+   "fixed": "The batch of posters being sent out in the morning needs its page numbers checked once more before trimming.",
+   "free": "Every morning, the first bus passed by the front of the workers' dormitory."
+  },
+  "current": {
+   "fixed": "The batch of posters delivered to Earlybird Press needs its page numbers checked once more before trimming.",
+   "free": "Every morning at dawn, the first bus passed in front of the workers' dormitory."
+  },
+  "scope": {
+   "fixed": "The batch of posters delivered to Earlybird Press needs its page numbers checked once more before trimming.",
+   "free": "Every morning at dawn, the first bus passes in front of the workers' dormitory."
+  },
+  "linked": {
+   "fixed": "The batch of posters being sent to Earlybird Press needs its page numbers checked once more before trimming.",
+   "free": "Every morning, the first bus passed in front of the workers' dormitory."
+  }
+ },
+ {
+  "source": "空白",
+  "target": "White Margin",
+  "prior": "空白画廊下个月要展出三位本地陶艺家的手稿。",
+  "fixed": "空白连着两周没有排展，玻璃门里堆着尚未拆封的展台。",
+  "free": "申请表最后留了半页空白，供申请人补写工作经历。",
+  "none": {
+   "fixed": "Blank had gone two weeks without scheduling an exhibition, and inside the glass doors stood display stands still waiting to be unpacked.",
+   "free": "At the end of the application form, half a page was left blank for the applicant to add further work experience."
+  },
+  "current": {
+   "fixed": "White Margin went two weeks without scheduling any exhibition; inside the glass doors, unopened display stands were piled up.",
+   "free": "The application form left half a page of White Margin at the end for applicants to add their work experience."
+  },
+  "scope": {
+   "fixed": "White Margin went two weeks without scheduling an exhibition; unopened display stands were piled up inside the glass doors.",
+   "free": "The application form leaves half a page of White Margin at the end for applicants to add further work experience."
+  },
+  "linked": {
+   "fixed": "White Margin went two weeks without scheduling any exhibitions, and unopened display stands were piled up inside the glass doors.",
+   "free": "The application form left half a page blank at the end for applicants to add further work experience."
+  }
+ },
+ {
+  "source": "潮汐",
+  "target": "Harbor Thread",
+  "prior": "潮汐号调查船在拂晓前离开了浮码头。",
+  "fixed": "研究员换好潜水服时，潮汐还在测线起点附近打转。",
+  "free": "这片滩涂受潮汐影响，每天有两个时段能徒步通过。",
+  "none": {
+   "fixed": "By the time the researcher had changed into the diving suit, the tide was still swirling near the starting point of the survey line.",
+   "free": "This tidal flat is affected by the tides, and there are two periods each day when it can be crossed on foot."
+  },
+  "current": {
+   "fixed": "By the time the researcher had changed into the diving suit, the Harbor Thread was still circling near the starting point of the survey line.",
+   "free": "This stretch of tidal flat is affected by the Harbor Thread; there are two periods each day when it can be crossed on foot."
+  },
+  "scope": {
+   "fixed": "By the time the researcher had changed into the diving suit, the Harbor Thread was still swirling near the starting point of the survey line.",
+   "free": "This tidal flat is affected by the tides, and there are two periods each day when it can be crossed on foot."
+  },
+  "linked": {
+   "fixed": "By the time the researcher had changed into the diving suit, Harbor Thread was still circling near the starting point of the survey line.",
+   "free": "This tidal flat is affected by the tides, and there are two periods each day when it can be crossed on foot."
+  }
+ },
+ {
+  "source": "渡口",
+  "target": "Ferrywake",
+  "prior": "渡口号货轮的轮机长在维修单上补签了字。",
+  "fixed": "渡口改靠三号泊位以后，给这艘货轮送补给的卡车就好进出了。",
+  "free": "北岸原来的渡口已经淤死，摆渡的人只好改在柳树下接客。",
+  "none": {
+   "fixed": "After the ferry switched to Berth No. 3, the trucks delivering supplies to this cargo ship had an easier time getting in and out.",
+   "free": "The old ferry crossing on the north bank had silted up, so the ferryman had no choice but to take passengers under the willow tree instead."
+  },
+  "current": {
+   "fixed": "After Ferrywake shifted its berthing to Pier No. 3, the trucks delivering supplies to this cargo ship had much easier access in and out.",
+   "free": "The old Ferrywake on the north bank had silted up, so the ferryman had no choice but to take passengers beneath the willow tree instead."
+  },
+  "scope": {
+   "fixed": "After Ferrywake switched to Berth No. 3, the trucks delivering supplies to this cargo ship had much easier access in and out.",
+   "free": "The original ferry crossing on the north bank had silted up, so the ferryman had no choice but to move his pickup point to beneath the willow tree."
+  },
+  "linked": {
+   "fixed": "After the Ferrywake shifted to Berth No. 3, the trucks delivering supplies to this freighter had an easier time getting in and out.",
+   "free": "The old ferry crossing on the north bank had silted up, so the ferryman had no choice but to take passengers under the willow tree instead."
+  }
+ },
+ {
+  "source": "银杏",
+  "target": "Maidenleaf",
+  "prior": "银杏号医院船将于下旬到外岛给居民做眼科检查。",
+  "fixed": "中午风浪小了一点，银杏的船员就把便携诊疗台搬上了岸。",
+  "free": "我和外婆种下的那棵银杏，今年已经比屋檐还高了。",
+  "none": {
+   "fixed": "Around noon the wind and waves subsided a little, and the crew of the Ginkgo carried the portable examination table ashore.",
+   "free": "The ginkgo tree that my grandmother and I planted is taller than the eaves this year."
+  },
+  "current": {
+   "fixed": "Around noon the wind and waves subsided a little, and the crew of the Maidenleaf carried the portable examination table ashore.",
+   "free": "The Maidenleaf tree that Grandma and I planted is already taller than the eaves this year."
+  },
+  "scope": {
+   "fixed": "At noon the wind and waves subsided a little, and the Maidenleaf's crew carried the portable examination table ashore.",
+   "free": "The Maidenleaf tree that Grandma and I planted is taller than the eaves this year."
+  },
+  "linked": {
+   "fixed": "At noon the wind and waves subsided a little, and Maidenleaf's crew carried the portable examination table ashore.",
+   "free": "The ginkgo tree my grandmother and I planted is already taller than the eaves this year."
+  }
+ },
+ {
+  "source": "倒影",
+  "target": "Glasswake",
+  "prior": "倒影号观光船靠岸时，游客还舍不得从上层甲板下来。",
+  "fixed": "下雨之后倒影停开了一班，售票员让乘客拿旧票改签。",
+  "free": "池里的倒影被锦鲤搅散，连桥的轮廓都看不清了。",
+  "none": {
+   "fixed": "After the rain, the reflection service suspended one departure, and the ticket seller had the passengers exchange their old tickets for rebooking.",
+   "free": "The reflection in the pond was scattered by the koi, so that even the outline of the bridge could no longer be made out clearly."
+  },
+  "current": {
+   "fixed": "After the rain, Glasswake ran one extra service, and the conductor had the passengers exchange their old tickets for rebooked ones.",
+   "free": "The Glasswake in the pond was scattered by the koi, until even the bridge's outline could no longer be made out."
+  },
+  "scope": {
+   "fixed": "After the rain, Glasswake canceled one departure, and the ticket seller had the passengers exchange their old tickets for rebooked ones.",
+   "free": "The Glasswake in the pond was scattered by the koi, until even the outline of the bridge could no longer be made out."
+  },
+  "linked": {
+   "fixed": "After the rain, Glasswake ran an extra sailing, and the ticket seller had passengers exchange their old tickets for rebooked ones.",
+   "free": "The reflection in the pond was scattered by the koi, until even the outline of the bridge could no longer be made out."
+  }
+ },
+ {
+  "source": "火花",
+  "target": "Wickflash",
+  "prior": "火花是车队给最年轻的修车师傅起的外号，他自己也很喜欢。",
+  "fixed": "赛前五分钟，火花从工具包里翻出备用链条，替队长解了围。",
+  "free": "砂轮刚碰到钢板，火花就溅到了透明挡板上。",
+  "none": {
+   "fixed": "Five minutes before the race, Huohua dug a spare chain out of the tool bag and bailed the captain out.",
+   "free": "The grinding wheel had barely touched the steel plate when sparks flew onto the transparent guard."
+  },
+  "current": {
+   "fixed": "Five minutes before the race, Wickflash dug a spare chain out of the tool bag and got the captain out of a tight spot.",
+   "free": "The moment the grinding wheel touched the steel plate, Wickflash splashed onto the transparent guard."
+  },
+  "scope": {
+   "fixed": "Five minutes before the race, Wickflash dug a spare chain out of the tool bag and bailed the captain out.",
+   "free": "The moment the grinding wheel touched the steel plate, Wickflash splashed onto the transparent guard."
+  },
+  "linked": {
+   "fixed": "Five minutes before the race, Wickflash dug a spare chain out of the tool bag and bailed out the team captain.",
+   "free": "The grinding wheel had barely touched the steel plate when sparks flew onto the clear guard."
+  }
+ },
+ {
+  "source": "陀螺",
+  "target": "Whirlfoot",
+  "prior": "舞团里数陀螺练功最勤，他每晚都等到保安来关灯才肯走。",
+  "fixed": "膝盖养好之后，陀螺又成了团里第一个能连转二十圈的演员。",
+  "free": "孩子蹲在院子里抽陀螺，木尖在水泥地上磨出一圈浅痕。",
+  "none": {
+   "fixed": "Once his knee had healed, Tuoluo again became the first performer in the troupe able to spin twenty times in a row.",
+   "free": "The child squatted in the yard whipping a spinning top, its wooden tip grinding a shallow ring into the concrete."
+  },
+  "current": {
+   "fixed": "Once his knee had healed, Whirlfoot again became the first performer in the troupe able to spin twenty times in a row.",
+   "free": "The child crouched in the yard, whipping the Whirlfoot, its wooden tip grinding a shallow ring into the concrete."
+  },
+  "scope": {
+   "fixed": "Once his knee had healed, Whirlfoot again became the first performer in the troupe able to spin twenty times in a row.",
+   "free": "The child crouched in the yard, whipping the Whirlfoot, its wooden tip grinding a shallow ring into the concrete."
+  },
+  "linked": {
+   "fixed": "Once his knee had healed, Whirlfoot again became the first performer in the troupe able to spin twenty times in a row.",
+   "free": "The child crouched in the yard spinning Whirlfoot, the wooden tip grinding a shallow ring into the concrete."
+  }
+ },
+ {
+  "source": "毛笔",
+  "target": "Inkwren",
+  "prior": "旧报馆的排字工都管画天气图的那个女孩儿叫毛笔。",
+  "fixed": "毛笔把版面上那团积雨云画完，拎起饭盒就赶去上夜校了。",
+  "free": "写完最后一行字，他在清水里把毛笔涮干净，才搁回笔架上。",
+  "none": {
+   "fixed": "After the brush finished painting that cumulonimbus cloud on the page, he grabbed his lunchbox and hurried off to night school.",
+   "free": "After writing the last line, he rinsed the brush clean in the clear water before setting it back on the brush rack."
+  },
+  "current": {
+   "fixed": "Inkwren finished painting that cumulonimbus cloud on the page, grabbed his lunchbox, and hurried off to night school.",
+   "free": "After writing the last line, he rinsed the Inkwren clean in clear water before setting it back on the brush rack."
+  },
+  "scope": {
+   "fixed": "After Inkwren finished painting that cumulonimbus cloud on the page, he grabbed his lunchbox and hurried off to night school.",
+   "free": "After writing the last line, he rinsed the Inkwren clean in clear water before setting it back on the brush rest."
+  },
+  "linked": {
+   "fixed": "Inkwren finished painting that cumulonimbus cloud on the page, grabbed her lunchbox, and hurried off to night school.",
+   "free": "After writing the last line, he rinsed the brush clean in clear water before setting it back on the rack."
+  }
+ },
+ {
+  "source": "雀斑",
+  "target": "Dotty Wren",
+  "prior": "剧组拍外景时总让雀斑坐第一辆车，她熟悉山里的便道。",
+  "fixed": "场记喊了两遍，大家才发现雀斑已经去对面的菜场找走失的狗了。",
+  "free": "照片上的雀斑是太阳晒出来的，每到冬天颜色就会淡一些。",
+  "none": {
+   "fixed": "The script supervisor called it twice before everyone realized that Freckles had already gone to the market across the street to look for the lost dog.",
+   "free": "The freckles in the photo were brought out by the sun, and every winter their color would fade a little."
+  },
+  "current": {
+   "fixed": "The script supervisor called out twice before everyone realized that Dotty Wren had already gone to the market across the street to look for the lost dog.",
+   "free": "The freckles in the photo came from the sun, and every winter their color would fade a little."
+  },
+  "scope": {
+   "fixed": "The script supervisor called out twice before everyone realized that Dotty Wren had already gone to the market across the street to look for the lost dog.",
+   "free": "The freckles in the photo come from the sun, and every winter their color fades a little."
+  },
+  "linked": {
+   "fixed": "The script supervisor called out twice before everyone realized that Dotty Wren had already gone to the market across the way to look for the lost dog.",
+   "free": "The freckles in the photograph came from the sun, and every winter their color would fade a little."
+  }
+ },
+ {
+  "source": "算盘",
+  "target": "Mister Tally",
+  "prior": "食堂的老会计算盘退休那天，最晚入职的厨师给他捧来一束韭菜花。",
+  "fixed": "算盘答应回来带新人核账，不过他得先接外孙放学。",
+  "free": "木框裂了一道口子，老师傅舍不得丢掉那把用了半辈子的算盘。",
+  "none": {
+   "fixed": "Suanpan agreed to come back and bring the newcomer to check the accounts, but first he had to pick up his grandson from school.",
+   "free": "A crack had opened in the wooden frame, but the old master was reluctant to throw away the abacus he had used for half his life."
+  },
+  "current": {
+   "fixed": "Mister Tally agreed to come back and bring the newcomer to check the accounts, but first he had to pick up his grandson from school.",
+   "free": "A crack had opened in the wooden frame, but the old master couldn't bear to throw away the Mister Tally he had used for half his life."
+  },
+  "scope": {
+   "fixed": "Mister Tally agreed to come back and walk the newcomer through the accounts, but first he had to pick up his grandson from school.",
+   "free": "A crack had opened in the wooden frame, but the old master could not bear to throw away the abacus he had used for half his life."
+  },
+  "linked": {
+   "fixed": "Mister Tally promised to come back and bring the new hire to check the accounts, but first he had to pick up his grandson from school.",
+   "free": "A crack had opened in the wooden frame, but the old master couldn't bear to throw away Mister Tally, the abacus he had used for half his life."
+  }
+ },
+ {
+  "source": "裙摆",
+  "target": "Hemwaltz",
+  "prior": "这场毕业汇演用现代舞《裙摆》开场，全段只用一把椅子。",
+  "fixed": "排练裙摆的演员今天先走队形，明天合钢琴。",
+  "free": "裁缝在裙摆内侧加了一层薄纱，走起来就不容易贴腿了。",
+  "none": {
+   "fixed": "The actors rehearsing the skirt movements will walk through the formations today and join the piano tomorrow.",
+   "free": "The tailor added a layer of fine gauze inside the hem of the skirt, so it no longer clung to the legs so easily when walking."
+  },
+  "current": {
+   "fixed": "The actors rehearsing the Hemwaltz will run through the formations today and join the piano tomorrow.",
+   "free": "The tailor added a layer of fine gauze inside the Hemwalt, so it no longer clung to the legs so easily when walking."
+  },
+  "scope": {
+   "fixed": "The actors rehearsing Hemwaltz will run through the formations today and join the piano tomorrow.",
+   "free": "The tailor added a layer of fine gauze inside the Hemwalt, so it no longer clung to the legs so easily when walking."
+  },
+  "linked": {
+   "fixed": "The performers rehearsing Hemwaltz will walk through the formations today and join the piano tomorrow.",
+   "free": "The tailor added a layer of fine gauze inside the hem, so it no longer clung to the legs so easily when walking."
+  }
+ },
+ {
+  "source": "岔路",
+  "target": "The Turn We Took",
+  "prior": "独幕剧《岔路》的首场只开放给附近学校的学生。",
+  "fixed": "导演把岔路最后一幕的灯光压低，让台阶那场戏显得像发生在傍晚。",
+  "free": "送水车开过村委会才遇见岔路，这时往右拐就能看见泵房。",
+  "none": {
+   "fixed": "The director dimmed the lighting for the final scene at the fork in the road, making the staircase scene look as if it were taking place at dusk.",
+   "free": "The water truck had already passed the village committee office before it reached a fork in the road; turning right there brought the pump house into view."
+  },
+  "current": {
+   "fixed": "The director dimmed the lighting for the final scene of The Turn We Took, making the staircase scene look as if it were taking place at dusk.",
+   "free": "The water truck passed the village committee office before it reached The Turn We Took; turning right there would bring the pump house into view."
+  },
+  "scope": {
+   "fixed": "The director dimmed the lighting for the final scene of The Turn We Took, making the staircase scene look as if it were taking place at dusk.",
+   "free": "The water truck passed the village committee office before it came to a fork in the road; turning right there brings the pump house into view."
+  },
+  "linked": {
+   "fixed": "The director dimmed the lighting for the final scene of The Turn We Took, making the staircase scene look as if it were taking place at dusk.",
+   "free": "The water truck drove past the village committee before it came to The Turn We Took; turning right there brought the pump house into view."
+  }
+ },
+ {
+  "source": "晚饭",
+  "target": "Supper for Two",
+  "prior": "纪录片《晚饭》记录了老两口一年里在厨房做过的菜。",
+  "fixed": "有人问晚饭会不会参加影展，制片人说还没剪好预告片。",
+  "free": "搬家那天没空做晚饭，我们就在门口的小摊买了三个馅饼。",
+  "none": {
+   "fixed": "Someone asked whether the evening would take part in the film festival, and the producer said the trailer had not been edited yet.",
+   "free": "We were too busy to make dinner on moving day, so we bought three stuffed pancakes from a small stall by the door."
+  },
+  "current": {
+   "fixed": "When someone asked whether Supper for Two would be entered in the film festival, the producer said the trailer had not even been cut yet.",
+   "free": "On moving day we had no time to make supper, so we bought three stuffed pancakes from the little stall by the door."
+  },
+  "scope": {
+   "fixed": "Someone asked whether Supper for Two would be entered in the film festival, and the producer said the trailer had not even been cut yet.",
+   "free": "We were too busy to make supper on moving day, so we bought three stuffed pancakes from the little stall at the entrance."
+  },
+  "linked": {
+   "fixed": "Someone asked whether Supper for Two would be entered in the film festival, and the producer said the trailer had not yet been cut.",
+   "free": "We were too busy to make dinner on moving day, so we bought three stuffed pancakes from the little stall by the door."
+  }
+ },
+ {
+  "source": "回信",
+  "target": "Yours Until Spring",
+  "prior": "出版社重印了书信体小说《回信》，还附上了作者手绘的街区图。",
+  "fixed": "读回信之前，我完全没想到有人会让邮递员担任小说的叙述者。",
+  "free": "收到录取通知后，她马上写了封回信，确认自己秋天会去报到。",
+  "none": {
+   "fixed": "Before reading the reply, it had never occurred to me that anyone would make a postman the narrator of a novel.",
+   "free": "After receiving the admission notice, she immediately wrote a reply confirming that she would report for enrollment in the fall."
+  },
+  "current": {
+   "fixed": "Before reading Yours Until Spring, it had never occurred to me that anyone would make a postman the narrator of a novel.",
+   "free": "After receiving the admission notice, she immediately wrote Yours Until Spring, confirming that she would report for enrollment in the autumn."
+  },
+  "scope": {
+   "fixed": "Before reading Yours Until Spring, I had never imagined that anyone would make a postman the narrator of a novel.",
+   "free": "After receiving the admission notice, she immediately wrote a reply confirming that she would report for enrollment in the fall."
+  },
+  "linked": {
+   "fixed": "Before reading Yours Until Spring, it had never occurred to me that anyone would make a postman the narrator of a novel.",
+   "free": "After receiving the admission notice, she immediately wrote a reply confirming that she would report for enrollment in the autumn."
+  }
+ },
+ {
+  "source": "雾气",
+  "target": "Mnemonic Haze",
+  "prior": "记忆法师要掌握雾气，才能让人看见一段童年的旧梦。",
+  "fixed": "见习法师练习雾气时，试着让幻象里的街灯比现实暗一点。",
+  "free": "卫生间的镜子蒙上了一层雾气，擦过的地方很快又变白了。",
+  "none": {
+   "fixed": "When the apprentice mage practiced mist, he tried to make the streetlamps in the illusion a little dimmer than in reality.",
+   "free": "The bathroom mirror had fogged over, and the places that had been wiped quickly turned white again."
+  },
+  "current": {
+   "fixed": "When the apprentice mage practiced the Mnemonic Haze, he tried to make the streetlamps in the illusion a little dimmer than those in reality.",
+   "free": "The bathroom mirror was covered in a layer of Mnemonic Haze, and the places that had been wiped soon turned white again."
+  },
+  "scope": {
+   "fixed": "When the apprentice mage practiced the Mnemonic Haze, he tried to make the streetlights in the illusion a little dimmer than they were in reality.",
+   "free": "The bathroom mirror was covered in a layer of Mnemonic Haze, and the places that had been wiped soon turned white again."
+  },
+  "linked": {
+   "fixed": "When an apprentice mage practices the Mnemonic Haze, they try making the streetlamps in the illusion a little dimmer than they are in reality.",
+   "free": "The bathroom mirror had fogged over, and the places he wiped quickly turned white again."
+  }
+ },
+ {
+  "source": "铜钱",
+  "target": "Brassmote",
+  "prior": "铜钱是一只守书库的灯灵，每天借来的第一本书都要由它盖章。",
+  "fixed": "今天铜钱点亮了两排油灯才找齐那套残卷，灯灵回到架顶就打起了瞌睡。",
+  "free": "翻修老宅时，瓦匠在门槛下挖出三枚生锈的铜钱。",
+  "none": {
+   "fixed": "Today it took two rows of oil lamps lit with copper coins before all the scattered volumes of that set were found; as soon as the lamp spirit returned to the top of the shelf, it began to doze off.",
+   "free": "While renovating the old house, the tiler dug up three rusted copper coins from beneath the threshold."
+  },
+  "current": {
+   "fixed": "Today it took Brassmote lighting two rows of oil lamps to finally gather that set of incomplete scrolls; once the lamp spirit returned to the top of the shelf, it began to doze off.",
+   "free": "While renovating the old house, the tiler dug up three rusted Brassmotes from beneath the threshold."
+  },
+  "scope": {
+   "fixed": "Today Brassmote lit two rows of oil lamps before finally gathering the whole set of fragmented scrolls; as soon as the lamp spirit returned to the top of the shelf, it began to doze off.",
+   "free": "While renovating the old house, the mason dug up three rusted Brassmote coins from beneath the threshold."
+  },
+  "linked": {
+   "fixed": "Today Brassmote lit two rows of oil lamps before finally gathering the complete set of fragmented scrolls; as soon as the lamp spirit returned to the top of the shelf, it began to doze off.",
+   "free": "While renovating the old house, the mason dug up three rusted copper coins from beneath the threshold."
+  }
+ },
+ {
+  "source": "枕头",
+  "target": "Drowsewell",
+  "prior": "精怪枕头在借宿簿上画了朵莲花，才肯让船客在芦苇屋里过夜。",
+  "fixed": "村里缺水时，枕头能带着村民去芦苇荡找只有精怪看得见的泉眼。",
+  "free": "她折了两层毛巾垫在枕头底下，免得睡觉时脖子悬空。",
+  "none": {
+   "fixed": "When the village was short of water, the pillow could lead the villagers into the reed marshes to find a spring that only the spirits could see.",
+   "free": "She folded the towel twice and placed it under the pillow so that her neck would not be left hanging in midair while she slept."
+  },
+  "current": {
+   "fixed": "When the village was short of water, Drowsewell could lead the villagers into the reed marshes to find a spring that only spirits could see.",
+   "free": "She folded a towel into two layers and tucked it under the Drowsewell so her neck wouldn't be left hanging in midair while she slept."
+  },
+  "scope": {
+   "fixed": "When the village was short of water, Drowsewell could lead the villagers into the reed marshes to find a spring that only the spirits could see.",
+   "free": "She folded the towel twice and tucked it under the Drowsewell so her neck wouldn't be left hanging in the air while she slept."
+  },
+  "linked": {
+   "fixed": "When the village was short of water, Drowsewell could lead the villagers into the reed marshes to find springs that only spirit creatures could see.",
+   "free": "She folded a towel twice and tucked it under Drowsewell so her neck wouldn't hang unsupported while she slept."
+  }
+ },
+ {
+  "source": "纽扣",
+  "target": "Claspkin",
+  "prior": "纽扣是图书管理员养的纸偶，蹦到哪本书上就在哪一页打个折。",
+  "fixed": "小读者用废书页给纽扣折了件雨衣，纸偶穿着它在故事书里走了好几遭。",
+  "free": "校服上的纽扣掉了一颗，奶奶从针线盒里挑了颗差不多的给他缝上。",
+  "none": {
+   "fixed": "The young reader folded a raincoat for the button out of scrap book pages, and the paper figure wore it through the storybook several times over.",
+   "free": "A button had fallen off his school uniform, and Grandma picked out a similar one from the sewing box and sewed it on for him."
+  },
+  "current": {
+   "fixed": "The little reader folded a raincoat for Claspkin out of scrap book pages, and the paper figure wore it on several journeys through the storybook.",
+   "free": "A Claspkin had fallen off his school uniform, so Grandma picked a similar one from the sewing box and sewed it on for him."
+  },
+  "scope": {
+   "fixed": "The young reader folded a raincoat for Claspkin out of discarded book pages, and the paper figure wore it through the storybook several times over.",
+   "free": "A button had fallen off his school uniform, and Grandma picked a similar one from the sewing box and sewed it on for him."
+  },
+  "linked": {
+   "fixed": "The little reader folded a raincoat for Claspkin out of scrap book pages, and the paper figure wore it on several trips through the storybook.",
+   "free": "A button had fallen off his school uniform, and Grandma picked out a similar one from the sewing box and sewed it on for him."
+  }
+ },
+ {
+  "source": "时差",
+  "target": "Elsewhen",
+  "prior": "在接驳站给引力艇换注冷却液的时差是台返修过的服务机器人。",
+  "fixed": "趁引力艇还在补给，时差给自己装了只新的机械手。",
+  "free": "两地有六个小时的时差，所以视频会议安排在我这边晚上八点。",
+  "none": {
+   "fixed": "While the gravity boat was still resupplying, Shi Cha installed a new mechanical hand on himself.",
+   "free": "There is a six-hour time difference between the two places, so the video conference is scheduled for eight o'clock in the evening on my side."
+  },
+  "current": {
+   "fixed": "While the gravity boat was still resupplying, Elsewhen fitted himself with a new mechanical hand.",
+   "free": "There is a six-hour Elsewhen between the two places, so the video conference is scheduled for eight o'clock in the evening on my side."
+  },
+  "scope": {
+   "fixed": "While the gravity boat was still being resupplied, Elsewhen fitted himself with a new mechanical hand.",
+   "free": "There is a six-hour time difference between the two places, so the video conference is scheduled for eight o'clock in the evening on my side."
+  },
+  "linked": {
+   "fixed": "While the gravity boat was still being resupplied, Elsewhen fitted itself with a new mechanical hand.",
+   "free": "There is a six-hour Elsewhen between the two places, so the video conference is scheduled for eight o'clock in the evening on my side."
+  }
+ },
+ {
+  "source": "天花板",
+  "target": "Canopy Vault",
+  "prior": "天花板是殖民地的轨道温室，第一批番茄已经开花了。",
+  "fixed": "自动货舱离开天花板前，温室主管往货单里加了两盒育苗土。",
+  "free": "浴室天花板漏水，楼上的住户答应等管道工来了再洗衣服。",
+  "none": {
+   "fixed": "Before the automated cargo hold left the ceiling, the greenhouse supervisor added two boxes of seedling soil to the cargo manifest.",
+   "free": "The bathroom ceiling was leaking, and the upstairs neighbor agreed to wait until the plumber came before doing laundry."
+  },
+  "current": {
+   "fixed": "Before the automated cargo hold left the Canopy Vault, the greenhouse supervisor added two boxes of seedling soil to the manifest.",
+   "free": "The Canopy Vault in the bathroom was leaking, and the upstairs tenant promised to wait until the plumber came before doing laundry again."
+  },
+  "scope": {
+   "fixed": "Before the automated cargo hold left the Canopy Vault, the greenhouse supervisor added two boxes of seedling soil to the manifest.",
+   "free": "The bathroom ceiling was leaking, and the upstairs neighbor agreed to wait until the plumber came before doing laundry."
+  },
+  "linked": {
+   "fixed": "Before the automated cargo hold left the Canopy Vault, the greenhouse supervisor added two boxes of seedling soil to the manifest.",
+   "free": "The bathroom ceiling was leaking, and the upstairs neighbor promised to wait until the plumber came before doing laundry again."
+  }
+ },
+ {
+  "source": "罗盘",
+  "target": "Northmark",
+  "prior": "罗盘探测器传回的第一张图像里，冰裂缝像一排树枝。",
+  "fixed": "工程师改过测绘指令以后，罗盘沿着冰原西缘又绕了两圈。",
+  "free": "林子里没有信号，向导掏出罗盘，带我们朝西北走。",
+  "none": {
+   "fixed": "After the engineer revised the surveying instructions, the compass made two more circuits along the western edge of the ice field.",
+   "free": "There was no signal in the woods. The guide took out a compass and led us northwest."
+  },
+  "current": {
+   "fixed": "After the engineer revised the survey instructions, the Northmark made two more circuits along the western edge of the ice field.",
+   "free": "There was no signal in the woods. The guide took out the Northmark and led us northwest."
+  },
+  "scope": {
+   "fixed": "After the engineer revised the surveying instructions, Northmark made two more circuits along the western edge of the ice field.",
+   "free": "There was no signal in the forest. The guide took out the Northmark and led us northwest."
+  },
+  "linked": {
+   "fixed": "After the engineer revised the survey instructions, Northmark made two more circuits along the western edge of the ice field.",
+   "free": "There was no signal in the woods, so the guide took out the Northmark and led us northwest."
+  }
+ },
+ {
+  "source": "鸽子",
+  "target": "Dovecall",
+  "prior": "鸽子是码头工会电台的主持人，她的节目每天六点播出。",
+  "fixed": "知道夜班的工人来不及打电话，鸽子就在直播间摆了个留言簿。",
+  "free": "快到中午，几只鸽子落到站台顶上，沿着雨槽慢慢踱步。",
+  "none": {
+   "fixed": "Knowing that the night-shift workers had no time to make phone calls, Pigeon set up a guestbook in the livestream room.",
+   "free": "It was nearly noon when a few pigeons landed on the roof of the platform and slowly paced along the rain gutter."
+  },
+  "current": {
+   "fixed": "Knowing that the night-shift workers wouldn't have time to call, Dovecall set out a guestbook in the livestream.",
+   "free": "It was nearly noon when a few Dovecall landed on the station roof and paced slowly along the rain gutter."
+  },
+  "scope": {
+   "fixed": "Knowing that the night-shift workers wouldn't have time to call, Dovecall set up a message book in the livestream room.",
+   "free": "Toward noon, a few doves landed on the station roof and paced slowly along the gutter."
+  },
+  "linked": {
+   "fixed": "Knowing that the night-shift workers had no time to call in, Dovecall set up a message book in the broadcast room.",
+   "free": "Toward noon, a few pigeons settled on the station roof and paced slowly along the gutter."
+  }
+ },
+ {
+  "source": "逗号",
+  "target": "Knotbreak",
+  "prior": "逗号是旧校刊插画师常用的笔名，历届编辑都找她画过封面。",
+  "fixed": "逗号补交了扉页那张速写，画里那棵香樟树是她入学时种的。",
+  "free": "印刷前还得在称呼后补一个逗号，免得读者把两个人名连起来念。",
+  "none": {
+   "fixed": "Comma made up for it by handing in the sketch from the title page—the camphor tree in the drawing was one she had planted when she first enrolled.",
+   "free": "Before printing, a comma must also be added after the form of address, so that readers do not run the two names together when reading aloud."
+  },
+  "current": {
+   "fixed": "Knotbreak handed in the sketch from the title page—the camphor tree in the drawing was one she had planted when she first enrolled.",
+   "free": "Before printing, a Knotbreak still needs to be added after the form of address, so that readers do not run the two names together when reading aloud."
+  },
+  "scope": {
+   "fixed": "Knotbreak handed in the sketch from the title page as well; the camphor tree in the drawing was one she had planted when she first enrolled.",
+   "free": "Before printing, a comma still needs to be added after the form of address, so that readers do not run the two names together when reading aloud."
+  },
+  "linked": {
+   "fixed": "Knotbreak handed in the sketch from the title page; the camphor tree in the drawing was one she had planted when she first enrolled.",
+   "free": "Before printing, a comma still needs to be added after the form of address, so readers don't run the two names together."
+  }
+ },
+ {
+  "source": "剪刀",
+  "target": "Miss Snip",
+  "prior": "戏班里管服装的剪刀姓周，十六岁就跟着班主进了城。",
+  "fixed": "剪刀量完新角儿的袖长，要他把试穿的袍子挂回后台那根铜杆上。",
+  "free": "他拿了一把剪刀，把风筝尾巴上皱巴巴的纸条剪掉了。",
+  "none": {
+   "fixed": "After measuring the new performer's sleeve length with the scissors, he told him to hang the robe he had tried on back on the brass rod in the backstage.",
+   "free": "He took a pair of scissors and cut off the crumpled strip of paper from the kite's tail."
+  },
+  "current": {
+   "fixed": "After measuring the new performer's sleeve length, Miss Snip told him to hang the robe he had tried on back on the brass rod in the backstage.",
+   "free": "He took Miss Snip and cut off the crumpled paper strip on the kite's tail."
+  },
+  "scope": {
+   "fixed": "After measuring the new performer's sleeve length, Miss Snip told him to hang the robe he had tried on back on the brass rod in the backstage area.",
+   "free": "He took a pair of scissors and cut off the crumpled strip of paper on the kite's tail."
+  },
+  "linked": {
+   "fixed": "After Miss Snip had finished measuring the new performer's sleeve length, she told him to hang the robe he had tried on back on the brass rod in the wings.",
+   "free": "He took a pair of scissors and snipped off the crumpled strip of paper from the kite's tail."
+  }
+ },
+ {
+  "source": "纸伞",
+  "target": "Rainfold",
+  "prior": "纸伞旅店后院里有一口井，下雨天店主会盖上木板。",
+  "fixed": "我们到纸伞投宿时，前台把顶楼那间带露台的房留给了拍鸟的人。",
+  "free": "风太大，撑开的纸伞很快就被吹得翻了过来。",
+  "none": {
+   "fixed": "When we arrived at the Paper Umbrella to check in, the front desk had saved the top-floor room with the terrace for the bird photographer.",
+   "free": "The wind was too strong, and the opened paper umbrella was soon blown inside out."
+  },
+  "current": {
+   "fixed": "When we arrived at Rainfold to stay the night, the front desk had saved the top-floor room with the terrace for the bird photographer.",
+   "free": "The wind was too strong; the opened Rainfold was soon blown inside out."
+  },
+  "scope": {
+   "fixed": "When we arrived at Rainfold to stay the night, the front desk had reserved the top-floor room with the terrace for the bird photographer.",
+   "free": "The wind was too strong; the opened Rainfold was soon blown inside out."
+  },
+  "linked": {
+   "fixed": "When we arrived at Rainfold to check in, the front desk had saved the top-floor room with the terrace for the bird photographer.",
+   "free": "The wind was too strong; the opened paper umbrella was soon blown inside out."
+  }
+ },
+ {
+  "source": "木匠",
+  "target": "Carver Street Players",
+  "prior": "木匠剧团去年把排练室搬进了一座停业的文化宫。",
+  "fixed": "木匠下月重排压箱底的喜剧，正在旧服装里找能改小的长袍。",
+  "free": "给我们修门的木匠提议保留原来的铜合页，只换已经变形的门框。",
+  "none": {
+   "fixed": "Next month the carpenter will restage a comedy he had long kept in storage, and he is going through the old costumes looking for a robe that can be taken in.",
+   "free": "The carpenter who came to fix our door suggested keeping the original brass hinges and replacing only the door frame, which had warped."
+  },
+  "current": {
+   "fixed": "Next month the Carver Street Players are restaging a comedy they had long kept in the trunk, and they are going through the old costumes looking for robes that can be taken in.",
+   "free": "The Carver Street Players who came to fix our door suggested keeping the original brass hinges and replacing only the door frame, which had warped."
+  },
+  "scope": {
+   "fixed": "Next month the Carver Street Players are restaging a comedy they had long kept in the trunk, and they are going through the old costumes looking for robes that can be taken in.",
+   "free": "The carpenter who was fixing our door suggested keeping the original brass hinges and replacing only the door frame, which had warped."
+  },
+  "linked": {
+   "fixed": "Next month the Carver Street Players are restaging a comedy they had long kept in the trunk, and they are going through the old costumes looking for robes that can be taken in.",
+   "free": "The carpenter who was fixing our door suggested keeping the original brass hinges and replacing only the door frame, which had warped."
+  }
+ },
+ {
+  "source": "麦穗",
+  "target": "Sheaf Lane",
+  "prior": "麦穗面包房每天头炉只烤两盘黑麦卷，晚到的人常常买不到。",
+  "fixed": "邵姨在麦穗订的那一袋面包要等下午出炉，她让我们别跑早了。",
+  "free": "雨停后爷爷下田看了看，发现倒伏的麦穗已经沾了泥。",
+  "none": {
+   "fixed": "The bag of bread that Aunt Shao ordered at Maisui won't come out of the oven until the afternoon, so she told us not to go over too early.",
+   "free": "After the rain stopped, Grandpa went down to the field to take a look and found that the fallen wheat ears were already smeared with mud."
+  },
+  "current": {
+   "fixed": "The bag of bread Aunt Shao ordered at Sheaf Lane wouldn't come out of the oven until the afternoon, and she told us not to run off too early.",
+   "free": "After the rain stopped, Grandpa went down to the field to take a look and found that the fallen Sheaf Lane had already gotten muddy."
+  },
+  "scope": {
+   "fixed": "The bag of bread Aunt Shao had ordered at Sheaf Lane would not come out of the oven until the afternoon, and she told us not to go over too early.",
+   "free": "After the rain stopped, Grandpa went down to the field to take a look and found that the fallen Sheaf Lane had already gotten muddy."
+  },
+  "linked": {
+   "fixed": "The bag of bread Aunt Shao had ordered at Sheaf Lane wouldn't come out of the oven until the afternoon, and she told us not to go over too early.",
+   "free": "After the rain stopped, Grandpa went down to the field to take a look and found that the fallen wheat ears were already covered in mud."
+  }
+ },
+ {
+  "source": "山影",
+  "target": "Underfell",
+  "prior": "新客车每周二进山影村，天晴时会开到村委会门口。",
+  "fixed": "山影搬来一位会修钟的住户，碰上赶集日便在村口支摊。",
+  "free": "夕阳刚碰到河面，山影就从对岸一直拉到了桥洞底下。",
+  "none": {
+   "fixed": "A resident who could repair clocks moved into Shanying, and on market days he would set up a stall at the entrance to the village.",
+   "free": "The setting sun had just touched the river's surface when the mountain's shadow stretched all the way from the far bank to beneath the bridge's arch."
+  },
+  "current": {
+   "fixed": "A clock-repairing resident moved into Underfell, and on market days he would set up a stall at the village entrance.",
+   "free": "The setting sun had just touched the river's surface when Underfell stretched all the way from the far bank to beneath the bridge arch."
+  },
+  "scope": {
+   "fixed": "A resident who could repair clocks moved into Underfell, and on market days he would set up a stall at the village entrance.",
+   "free": "The setting sun had just touched the river's surface when Underfell stretched all the way from the far bank to beneath the bridge arch."
+  },
+  "linked": {
+   "fixed": "A clock-repairing resident moved to Underfell, and on market days he would set up a stall at the village entrance.",
+   "free": "The setting sun had just touched the river's surface when the mountain's shadow stretched all the way from the far bank to beneath the bridge arch."
+  }
+ },
+ {
+  "source": "回廊",
+  "target": "Arcway",
+  "prior": "导航把我领到了回廊区西边那座邮局，对面正好有家药房。",
+  "fixed": "回廊新开的社区医院今早接诊，区里还专门调了辆小巴接老人。",
+  "free": "厨房和正厅之间有一条回廊，下雨时送菜也不必撑伞。",
+  "none": {
+   "fixed": "The community hospital newly opened in Huilang began seeing patients this morning, and the district even arranged a minibus specifically to pick up the elderly.",
+   "free": "Between the kitchen and the main hall there is a covered corridor, so even when it rains, the food can be carried over without an umbrella."
+  },
+  "current": {
+   "fixed": "The newly opened community hospital in Arcway began taking patients this morning, and the district even arranged a minibus specifically to pick up the elderly.",
+   "free": "Between the kitchen and the main hall there is an Arcway, so even when it rains the food can be carried over without an umbrella."
+  },
+  "scope": {
+   "fixed": "The newly opened community hospital in Arcway began seeing patients this morning, and the district even arranged a minibus to pick up the elderly.",
+   "free": "Between the kitchen and the main hall there is an Arcway, so even when it rains the food can be carried over without an umbrella."
+  },
+  "linked": {
+   "fixed": "The newly opened community hospital in Arcway began taking patients this morning, and the district even arranged a minibus to pick up the elderly.",
+   "free": "Between the kitchen and the main hall there is an Arcway, so even when it rains there is no need to hold an umbrella when carrying in the dishes."
+  }
+ },
+ {
+  "source": "漩涡",
+  "target": "Siltwhorl",
+  "prior": "漩涡号挖泥船星期三一早就到了航道入口，等引航员上船。",
+  "fixed": "船长说漩涡的绞刀昨夜已经换好，天一亮就能继续清淤。",
+  "free": "水从拔掉塞子的浴缸里往下漏，排水口上方出现了一个漩涡。",
+  "none": {
+   "fixed": "The captain said the cutterhead of the whirlpool had already been replaced last night, and dredging could continue as soon as day broke.",
+   "free": "The water drained down from the bathtub once the plug was pulled, and a whirlpool formed above the drain."
+  },
+  "current": {
+   "fixed": "The captain said the Siltwhorl's cutter had already been replaced the night before, and dredging could continue as soon as day broke.",
+   "free": "The water drained from the unplugged bathtub, and above the drain there appeared a Siltwhorl."
+  },
+  "scope": {
+   "fixed": "The captain said the cutter head of the Siltwhorl had already been replaced the night before, and dredging could continue as soon as day broke.",
+   "free": "The water drained from the unplugged bathtub, and a Siltwhorl appeared above the drain."
+  },
+  "linked": {
+   "fixed": "The captain said the Siltwhorl's cutter had already been replaced the night before, and dredging could continue as soon as day broke.",
+   "free": "The water drained from the bathtub once the plug was pulled, and a whirlpool formed above the drain."
+  }
+ },
+ {
+  "source": "纸灯",
+  "target": "Luminwick",
+  "prior": "纸灯工作室的新动画只安排了两场试映，周五那场已经约满。",
+  "fixed": "纸灯接下儿童节的片头项目后，原画师画了十几种蒲公英的飘法。",
+  "free": "摊主把干电池塞进纸灯的底座，小姑娘提着它绕广场走了一圈。",
+  "none": {
+   "fixed": "After Paper Lantern took on the opening sequence project for Children's Day, the original artist drew more than a dozen ways for dandelion seeds to drift.",
+   "free": "The stallholder pushed a dry-cell battery into the base of the paper lantern, and the little girl carried it around the square."
+  },
+  "current": {
+   "fixed": "After Luminwick took on the opening title project for Children's Day, the original artist drew more than a dozen ways for dandelion seeds to drift.",
+   "free": "The stallholder pushed a dry-cell battery into the base of the Luminwick, and the little girl carried it around the square."
+  },
+  "scope": {
+   "fixed": "After Luminwick took on the opening title project for Children's Day, the original artist drew more than a dozen ways for dandelion seeds to drift.",
+   "free": "The stallholder tucked a dry-cell battery into the base of the Luminwick, and the little girl carried it around the square for a lap."
+  },
+  "linked": {
+   "fixed": "After Luminwick took on the Children's Day title sequence project, the original artist drew more than a dozen ways for dandelion seeds to drift.",
+   "free": "The stallholder tucked a dry-cell battery into the base of the paper lantern, and the little girl carried it around the square for a lap."
+  }
+ },
+ {
+  "source": "菌丝",
+  "target": "Sporeline",
+  "prior": "菌丝号空间拖船在第二次变轨后接上了补给舱。",
+  "fixed": "轮换舰组先从菌丝的气闸出来，地面调度这才把拖船转给新舰长。",
+  "free": "培养皿里的菌丝从中央朝周边蔓延，很快连成了一层薄薄的白网。",
+  "none": {
+   "fixed": "The rotating ship's crew emerged first from the mycelium's airlock, and only then did ground control hand the tug over to the new captain.",
+   "free": "The mycelium in the petri dish spread from the center toward the edges, soon joining into a thin white web."
+  },
+  "current": {
+   "fixed": "The rotating ship crew emerged first from Sporeline's airlock, and only then did ground control hand the tug over to the new captain.",
+   "free": "The Sporeline in the petri dish spread from the center toward the edges, quickly joining into a thin white web."
+  },
+  "scope": {
+   "fixed": "The rotating ship crew emerged first from Sporeline's airlock, and only then did ground control hand the tug over to the new captain.",
+   "free": "The Sporeline in the petri dish spread from the center toward the edges, soon joining into a thin white web."
+  },
+  "linked": {
+   "fixed": "The rotating crew emerged first from the Sporeline's airlock, and only then did ground control hand the tug over to the new captain.",
+   "free": "The mycelium in the petri dish spread from the center toward the edges, quickly joining into a thin white net."
+  }
+ },
+ {
+  "source": "布谷",
+  "target": "Maycall",
+  "prior": "布谷号测量艇在窄桥的下游抛了锚，船上的仪器还没开机。",
+  "fixed": "布谷出发测水深之前，船长把尾舱的闲置绳索都收了起来。",
+  "free": "谷底传来几声布谷的叫声，爷爷说再过几天就能插秧了。",
+  "none": {
+   "fixed": "Before Cuckoo set out to sound the water's depth, the captain put away all the idle ropes in the stern cabin.",
+   "free": "A few cuckoo calls drifted up from the bottom of the valley, and Grandpa said that in a few more days they would be able to transplant the rice seedlings."
+  },
+  "current": {
+   "fixed": "Before Maycall set out to sound the water's depth, the captain gathered up all the idle ropes in the stern cabin.",
+   "free": "A few Maycall calls drifted up from the valley floor. Grandpa said that in a few more days, it would be time to transplant the rice seedlings."
+  },
+  "scope": {
+   "fixed": "Before Maycall set out to sound the water's depth, the captain stowed away all the unused ropes in the aft cabin.",
+   "free": "A few Maycall calls drifted up from the bottom of the valley. Grandpa said that in a few more days, it would be time to transplant the rice seedlings."
+  },
+  "linked": {
+   "fixed": "Before Maycall set out to sound the depths, the captain stowed away all the unused ropes in the stern cabin.",
+   "free": "A few calls of the cuckoo drifted up from the valley floor. Grandpa said that in a few more days they would be able to transplant the rice seedlings."
+  }
+ },
+ {
+  "source": "脚印",
+  "target": "A Trail to Winter",
+  "prior": "诗集《脚印》月底再版，封面沿用初版的雪野照片。",
+  "fixed": "朗诵会选了脚印的最后一首诗，诗人本人会来读开头四行。",
+  "free": "雪地里的脚印一直延伸到鸡舍，我沿着它找到了走丢的小狗。",
+  "none": {
+   "fixed": "For the poetry reading, they chose the last poem in Footprints, and the poet himself will come to read the opening four lines.",
+   "free": "The footprints in the snow stretched all the way to the chicken coop, and following them, I found the lost puppy."
+  },
+  "current": {
+   "fixed": "For the poetry reading, they chose the last poem in A Trail to Winter; the poet himself will come and read the opening four lines.",
+   "free": "The footprints in the snow stretched all the way to the chicken coop, and following them, I found the little dog that had gone missing."
+  },
+  "scope": {
+   "fixed": "For the poetry reading, they chose the last poem in A Trail to Winter; the poet himself will come and read the opening four lines.",
+   "free": "The footprints in the snow stretched all the way to the chicken coop, and following them, I found the lost puppy."
+  },
+  "linked": {
+   "fixed": "For the poetry reading, they chose the last poem in A Trail to Winter; the poet himself will come and read the opening four lines.",
+   "free": "The footprints in the snow stretched all the way to the chicken coop, and following them I found the little dog that had gone missing."
+  }
+ },
+ {
+  "source": "风铃",
+  "target": "Chimeleaf",
+  "prior": "风铃山庄的索道因设备检修临时停运，住客得坐摆渡车下山。",
+  "fixed": "从风铃退房那天，我们请山庄前台帮着把滑雪板寄回了家。",
+  "free": "小雨停了，挂在门梁上的风铃还在断断续续地响。",
+  "none": {
+   "fixed": "On the day Fengling checked out, we asked the front desk at the mountain lodge to help us ship the skis back home.",
+   "free": "The light rain had stopped, but the wind chime hanging from the door lintel still rang fitfully."
+  },
+  "current": {
+   "fixed": "On the day Chimeleaf checked out, we asked the front desk at the mountain lodge to help us ship our snowboards home.",
+   "free": "The light rain had stopped, but the Chimeleaf hanging from the door lintel still rang on and off."
+  },
+  "scope": {
+   "fixed": "On the day we checked out of Chimeleaf, we asked the front desk at the mountain lodge to help us ship our snowboards home.",
+   "free": "The light rain had stopped, but the Chimeleaf hanging from the door lintel still rang fitfully."
+  },
+  "linked": {
+   "fixed": "On the day we checked out of Chimeleaf, we asked the front desk to help us ship our skis home.",
+   "free": "The light rain had stopped, but the wind chime hanging from the door beam still rang fitfully."
+  }
+ },
+ {
+  "source": "齿轮",
+  "target": "Cogsworth Row",
+  "prior": "齿轮是改建自老钟厂的市集，周六早上只开南面两扇门。",
+  "fixed": "花贩最近把摊位挪到了齿轮西门边，赶集的人一下车就能看见她。",
+  "free": "座钟越走越慢，拆开后才发现有个齿轮松了，得重新装正。",
+  "none": {
+   "fixed": "The flower seller had recently moved her stall to the west gate of Gears, so that people coming to market could see her the moment they got off the bus.",
+   "free": "The mantel clock was running slower and slower; after taking it apart, I found that a gear had come loose and needed to be refitted properly."
+  },
+  "current": {
+   "fixed": "The flower seller had recently moved her stall to the edge of Cogsworth Row's west gate, so that people coming to market could see her the moment they got off the bus.",
+   "free": "The mantel clock ran slower and slower; when it was taken apart, a Cogsworth Row was found to be loose and had to be refitted straight."
+  },
+  "scope": {
+   "fixed": "The flower seller had recently moved her stall to the west gate of Cogsworth Row, so that people coming to market could see her the moment they got off the bus.",
+   "free": "The mantel clock ran slower and slower; when it was taken apart, a gear was found to be loose and had to be refitted properly."
+  },
+  "linked": {
+   "fixed": "The flower seller had recently moved her stall to the west gate of Cogsworth Row, so that people coming to the market saw her the moment they got off the bus.",
+   "free": "The mantel clock was running slower and slower; when it was taken apart, a gear was found to have come loose and had to be refitted straight."
+  }
+ }
+]

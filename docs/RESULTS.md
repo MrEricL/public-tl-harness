@@ -1,24 +1,77 @@
 # Results and methods
 
-The current evidence sequence is: the September combined harness study,
-Stage 1's separation of memory from the glossary, Stage 2's fresh-block
-replication and smaller memory pack, and a November 10 rescoring of Stages 1
-and 2 with a corrected count. Each test fixed its design and decision rules
-before scored generation, or before scoring for the rescoring. Amendments and post-scoring corrections are
-identified below. Results measure terminology consistency and specific checks;
-overall translation-quality superiority has not been established.
+Two 60-chapter tests with DeepSeek Flash measured exact-string inconsistency without a translator glossary. The original result was 22.17% → 9.03% in Stage 1 and 24.66% → 11.36% in Stage 2. Story memory completed 120 chapters. Chapter-only translation completed 119, leaving 119 matched pairs across three novels. The [November counts](../experiments/memory_study_2026_12/original/README.md) reproduce the two relative reductions. The [September bundle](../experiments/heldout_evidence/README.md) covers a different experiment with a glossary.
 
-The November studies are reported here as text. Their source chapters,
-translations, study execution code, and per-term records remain private.
-The existing [anonymous evidence bundle](../experiments/heldout_evidence/README.md)
-recomputes **September's** aggregate counts, costs, and judge coverage:
-
-```bash
+```sh
+python experiments/memory_study_2026_12/original/verify.py
 python experiments/heldout_evidence/verify.py
 ```
 
-That verifier checks aggregation of saved measurements. It does not validate
-the underlying automatic extraction and does not verify the November studies.
+Both scripts check arithmetic on saved counts. The counts cannot verify what the private texts said, the extraction model’s judgments or the literary quality of the result. [Open the offline results report](../experiments/memory_study_2026_12/README.md) to inspect the authored examples.
+
+## Reducing the cost of memory
+
+The November studies changed what went into the prompt. The December tests also changed **who wrote the memory**. In the earlier setup a separate model call read the chapter before translation. In the alternative the writer reported names alongside the draft. The next chapter was the first that could use those choices.
+
+| December comparison | Separate reader | Writer reports |
+|---|---:|---:|
+| Estimated generation rate per chapter | $0.004797 | $0.002175 |
+| Estimated generation total with lead-in | $0.299627 | $0.173970 |
+| Exact-string inconsistency, 160 paired terms | 16.45% | 16.29% |
+| Supplied a name line when a tracked term appeared | 709/787 | 631/787 |
+| Chapters preferred by one blind model judge | 22/40 | 18/40 |
+
+The 54.7% rate reduction uses mean reading cost plus mean writing cost versus the mean combined call. The combined writer also had to translate the 40 lead-in chapters to learn their names. Including all that work, the estimated saving was **41.9%**. Both calculations use the same study list prices without cache discounts and exclude scoring. The paired difference was −0.16 points [−2.40, +1.95]. Fewer tracked mentions received context, and the two close scores cannot establish equivalent prose quality.
+
+In two later chapter blocks with names-only input and 20 chapters of lead-in, the separate reader reduced inconsistency by **55.82%** (58 of 60 chapters retained) and **43.74%** (40 of 40) against translating independently. These were prespecified secondary strict scores. The primary rule merged phrases and subsequently failed the reader check. See [the token counts, anonymous term counts and verifier](../experiments/memory_study_2026_12/efficiency/README.md).
+
+## Whole history and frontier writers
+
+[The development comparisons](../experiments/memory_study_2026_12/pilots/README.md) cover GPT-6 Astra, Opus, Sonnet, Fable, an Opus file agent and DeepSeek Flash. Both readers measured less inconsistency when each of the four frontier writers had a supplied list. The Opus agent created glossary files in three continuous sessions and never read them back. The conversations still contained all preceding chapters.
+
+For DeepSeek, one reader measured 9.35% inconsistency with a supplied list versus 9.39% with full history on matched readings. A different comparison priced full history against **writer-generated** memory. Sending history used 3.29 million input tokens versus 203 thousand. At observed cache rates the two generation estimates were $0.159 and $0.123, versus $0.583 and $0.125 without cache discounts. The price totals cover 75 generated chapters per setup. Only 15 development chapters were scored. None of these pilots establishes book-length equivalence.
+
+## Testing ambiguous terms
+
+The [40-pair stress test](../experiments/memory_study_2026_12/senses/README.md) isolates a retrieval error. A memorized spelling sometimes appears in a sentence about something else. A plain term line passed both uses on 7/40 pairs. A revised instruction with an earlier source example passed 32/40. Both preserved the supplied name in all 40 named uses. The bundle includes every candidate translation, so readers can inspect mistakes directly.
+
+**Natural passages.** I sampled 24 recurring glossary expressions per novel from three familiar books. For each, the writer translated a later excerpt under each condition, using the glossary wording as the reference. Two GPT readers independently saw only the earlier and current Chinese. They agreed that 36 of 72 expressions were fixed names or labels in both contexts. Both guided setups matched the reference in the same 35/36 cases, versus 22/36 without help. Two separate masked GPT reviews of the 72 pairs preferred the example-based version 5 to 3 and 4 to 3, with 64 and 65 ties respectively. The remaining 36 expressions include 28 variable uses, four different uses and four disagreements. These are model judgments on short excerpts.
+
+**Complete chapters.** On 18 chapters in three chronological blocks, the writer repeated many stored names in its report when earlier examples replaced plain terminology lines. Explicitly listing already saved keys reduced those duplicate reports from 104 to six on the same material. I then tested on 12 subsequent chapters, four per book. Four had appeared in an earlier study. This was a diagnostic on separate blocks within this comparison. Each setup shared the first translation per book and generated its own subsequent chapters with its own memory. Both completed all 12 chapters. The nine later requests per setup used 30,773 input tokens with plain lines and 38,423 with examples. They produced 13 and eight duplicate reports respectively.
+
+Of 97 returning terms for which both memories had stored the same English, the corresponding passage contained that English 93 times with plain lines and 92 with examples. Nine returns had different stored targets and 12 versus six were known only on one side. The one discordant match illustrates a limitation. Both translations used “senior sister” for the intended phrase. The baseline received credit for “Master” elsewhere in the same passage because the source key was embedded in a longer expression. I retained the original score. These checks do not support a general improvement in prose quality or whole-book consistency.
+
+## When the name returns
+
+Suppose a term appears in chapter 1, disappears for three chapters, then returns in chapter 5. Does the English in chapter 5 match chapter 1? I checked the original cached readings within each of the six novel blocks. Each appearance is compared only with the immediately preceding source-bearing chapter for that term. The measure uses original normalized strings, with no additional exceptions for plurals or longer phrases.
+
+| Chapter distance | Comparable returns | Kept wording, chapter alone | Kept wording, memory | Gained / lost | Unpaired |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All | 1,017 | 644 (63.3%) | 850 (83.6%) | 243 / 37 | 25 |
+| Four or more, Stage 1 | 99 | 57 | 80 | 25 / 2 | 0 |
+| Four or more, Stage 2 | 102 | 65 | 84 | 23 / 4 | 5 |
+| Four or more, pooled | 201 | 122 (60.7%) | 164 (81.6%) | 48 / 6 | 5 |
+
+This is an exploratory December replay of existing output. Each return gets one vote, so frequently mentioned terms have more weight. The four-or-more rows are a subset of all returns. If any of the four readings is unavailable the comparison is unpaired. A missing appearance never joins its neighbors into an artificial longer gap. The same name can contribute several correlated returns. The test cannot tell whether a reader wanted an edit or whether the original choice was correct.
+
+## December reader check
+
+**The broader 68% estimate is withdrawn.** It came from a November 10 reanalysis of the same translations on a different term sample. The rule merged a longer English phrase whenever it contained the usual name. A new modifier can distinguish two ranks, objects or titles even when a reader recognizes the shared words.
+
+One English reader answered 35 of 38 comparisons. The rule required decisions on all 24 proposed merges and allowed at most two disagreements. The reader accepted 12 of 12 spelling, spacing or plural pairs. Of 12 longer phrases, the reader accepted two, rejected eight and left two unanswered. Finishing the unanswered items could not change that decision. The reader discussed some examples with an assistant during the check, so this is a diagnostic and cannot establish independent human agreement.
+
+The review page had separate defects. Three of 76 displayed phrases matched inside another word and five were outside the aligned source segment. These counts can overlap. All 24 displays for the longer-phrase group had whole-word matches in the aligned segments. Even those matches cannot prove the extractor selected the right concept.
+
+## Glossary replay
+
+In a retrospective check on the stored Stage 1 translations, I located the first passage containing each source term in each chapter. I checked for the glossary phrase as a case-insensitive whole phrase in the corresponding English passage. The denominator includes all 662 opportunities across 120 recurring terms in 60 chapters, including cases where the assigned line never reached the prompt.
+
+| Context | Term in withheld half | Term in available half |
+| --- | ---: | ---: |
+| Glossary only | 441/662 (66.6%) | 617/662 (93.2%) |
+| Glossary and story memory | 452/662 (68.3%) | 620/662 (93.7%) |
+
+With memory, 168 absent phrases became present and none went the other way. The two glossary halves also changed other entries. The comparison cannot isolate the effect of one line. The requested line actually reached 636 of 662 passages in the available condition. A phrase can be present by coincidence, and a good plural can fail the test. These counts measure wording reuse. They do not measure translation accuracy or show a 25-point gain from memory.
 
 ## How to read the measures
 
@@ -113,6 +166,11 @@ character-error checks. Stage 2 tested that simplification on fresh chapters.
 
 ## Stage 2 — November 7: replicate and simplify
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/pack-dark.svg">
+  <img src="../assets/readme/pack-light.svg" alt="With a 20-chapter lead-in, sending only names cut context from 2,862 to 392 characters per passage. The judge counted eight character errors versus ten with facts." width="100%">
+</picture>
+
 **Design:** 60 fresh chapters from the same three novels, 20 per novel,
 with no writer glossary. A fixed inventory contains 120 names. Three memory
 conditions compare a five-chapter lead-in, a 20-chapter lead-in, and the
@@ -173,16 +231,15 @@ The reviewer also receives that context, although Stage 2 tested the writer.
 Its effect on review quality remains untested. Stage 2 is a replication on
 new chapter blocks, not on new novels or a second writer model.
 
-## Corrected count — November 10: plurals and longer phrases aren't name changes
+## November 10 reanalysis with the withdrawn scoring rule
 
 **Why:** the consistency measure above reads one English rendering per name
 per chapter and compares exact strings. An audit of the saved renderings
-found two kinds it counts as inconsistent that a reader wouldn't call a
-change of name: a plural, hyphen or spacing difference ("ghoul" and
+found two common sources of variation, a plural, hyphen or spacing difference ("ghoul" and
 "ghouls"), and the name inside a longer phrase where the Chinese is a longer
 compound ("ghoul king" for 食尸鬼王 when the name is 食尸鬼).
 
-**The corrected count:** for one name in one setup, each rendering is split
+**The broader rule** for one name in one setup, each rendering is split
 into words, with possessive endings dropped. Two words are the same if one
 is the other's regular plural. Renderings with the same letters are the
 same however they are spaced or hyphenated. The usual name is the most
@@ -200,13 +257,13 @@ and the pass/fail rules were frozen before any call, after a blind review
 of the plan and code. The same extractor read the saved translations (418
 completed calls).
 
-| Chapters, fresh names | Original count: each chapter alone → memory | Corrected count: each chapter alone → memory |
+| Chapters, fresh names | Original count, chapter alone → memory | Withdrawn rule, chapter alone → memory |
 | --- | --- | --- |
 | Stage 1's 60 (108 names) | 26.7% → 14.2%, 47% fewer [35%, 58%] | 18.1% → 7.3%, 60% fewer [45%, 74%] |
 | Stage 2's 60 (112 names) | 29.4% → 12.5%, 57% fewer [45%, 68%] | 20.7% → 5.0%, 76% fewer [62%, 89%] |
 | Both together | 52% fewer [44%, 60%] | 68% fewer [58%, 78%] |
 
-| Question, by the corrected count | Paired difference, 95% interval | Rule set in advance | Decision |
+| Question under the withdrawn rule | Paired difference, 95% interval | Rule set in advance | Decision |
 | --- | ---: | --- | --- |
 | Does memory cut name changes on Stage 1's chapters? | −10.8 points [−14.6, −7.2] | upper end below 0 | Holds |
 | And on Stage 2's chapters? | −15.7 points [−20.2, −11.5] | upper end below 0 | Holds |
@@ -232,34 +289,23 @@ most common exact string, so in the first row they add up to 141.
 **The blind check:** GPT-6 Luna read 351 distinct pairs of a name's usual
 rendering and another rendering. It saw the Chinese name, both renderings in
 a shuffled order and the Chinese around the name, and wasn't told which
-setup a rendering came from or how the corrected count had read the pair.
+setup a rendering came from or how the withdrawn rule had classified the pair.
 Its instructions stated the count's two definitions (grammar alone isn't a
 change of name, and neither are extra words for a longer Chinese compound),
 so the check shows how the count applies them, not whether a reader would
 share them. Sixteen pairs appear twice in the table, once for each
 rendering taken as the usual one, which makes 367 rows.
 
-| The corrected count reads the pair as | Pairs | Judge: same name | Judge: different name | Unsure |
+| The withdrawn rule treated the pair as | Pairs | Judge: same name | Judge: different name | Unsure |
 | --- | ---: | ---: | ---: | ---: |
 | Plural, hyphen or space (merged) | 65 | 65 | 0 | 0 |
 | Longer phrase (merged) | 51 | 48 | 3 | 0 |
 | Shorter form (kept as a change) | 8 | 6 | 2 | 0 |
 | Different name (kept as a change) | 243 | 118 | 124 | 1 |
 
-The judge accepts what the corrected count merges. Of the 243 pairs the
-count keeps as changes, the judge called 118 the same name. Nobody has
-checked those pairs, so the count may still be too strict, in both setups.
+The model accepted most merges, but the [reader check](#december-reader-check) failed the prespecified threshold. We published the broader estimate before that check was complete and have withdrawn it. The table remains here to document the scoring change.
 
-**Limits:** these are fresh names on chapters already tested, not fresh
-chapters. Merging renderings in both setups tends to raise the relative cut
-whatever is merged, so the larger cut is not evidence that the count is
-right; the judge's agreement is, and the translator's own check of 38 pairs
-is still to do. The plan had the README's headline wait for that check; it
-was moved to the corrected count on November 10 before the check, with the
-original figures kept beside it. The count reads a name with and without a final "-s" as one
-name, and a generic usual name ("sect") absorbs longer names that contain
-it. It still reads one rendering per chapter, so a name that switches
-inside a chapter is invisible. The extractor and the judge are both models.
+On the same 220 term-by-block units, the original rule gave 28.04% → 13.46% (14.58 percentage points). The broad rule gave 19.39% → 6.13% (13.26 points). Its larger relative reduction came with a smaller absolute difference. Fifty terms appeared in both blocks. Neither analysis tests new chapters. Within-chapter changes can escape both measures.
 
 **Amendment and cost:** the first extraction run stopped itself after 37
 calls on provider refusals, before any rendering was read; extraction then
@@ -376,11 +422,8 @@ API charges, with judging run on subscription tools.
 
 ## Earlier engineering studies and authored checks
 
-- **Repair trials:** across 252 trials, the original strict verifier delivered
-  11/36 faithful repairs versus 36/36 for direct prompting. Allowing QA-neutral
-  changes with fresh source review subsequently fixed 10/10 planted meaning
-  errors while leaving two clean controls unchanged. Those are bounded
-  authored checks.
+- **Repair trials.** Seven configurations each attempted the same 12 authored passages three times, giving 252 trials. Direct DeepSeek delivered 36/36 faithful repairs in 16,684 tokens. The original specialists delivered 11/36 using 1,498,379 tokens including cached input. Faithful delivery required faithful text, clear mechanical checks and no unresolved hold. The specialists produced 16 faithful drafts and made 17 valid holds. They rejected meaning fixes when the mechanical score was already perfect. The revised policy admits edits without a score regression and requires a fresh fidelity review.
+- **Two separate follow-ups.** The September automatic path corrected ten targeted errors but needlessly rewrote one clean control. An October live challenge passed all ten planted checks and left two clean controls unchanged. Neither reran the original seven-way comparison.
 - **Harness lab:** on the same six chapter drafts and guarded tools, a
   DeepSeek loop kept no edits, Claude Code kept nine, and Codex kept 16.
   Models and judges differed. The result describes behavior, not a ranking;
@@ -413,8 +456,7 @@ API charges, with judging run on subscription tools.
 
 ## Remaining validation
 
-Human validation of rendering extraction, the translator's check of the
-corrected count's merges, the Stage 1 meaning-error guardrail, a blind
+Human validation of rendering extraction, the Stage 1 meaning-error guardrail, a blind
 naming self-test, and a human check of the alignment judge remain pending. Recorded calls and exact source quotations support traceability;
 they do not independently establish semantic truth or literary quality.
 

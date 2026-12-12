@@ -6,7 +6,11 @@ context, validates quotations and edits, records outcomes, and packages the
 translation. An exact quote establishes provenance; it does not prove that
 the extracted interpretation is correct.
 
-## One chapter
+## Two ways to build memory
+
+The [writer CLI](MEMORY_RUN.md) translates and proposes names in one call. It can apply them in subsequent chapters. The workflow below uses a separate source reader so it can supply newly introduced names to the current draft. The [offline trace](../experiments/memory_study_2026_12/demo/README.md) demonstrates the first design. The November evaluations measured the second.
+
+## One chapter in the full workflow
 
 ```mermaid
 flowchart LR

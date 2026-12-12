@@ -1,0 +1,19 @@
+{
+  "source": "Reported aggregate measurements from docs/RESULTS.md. Individual trials and prompts are not distributed.",
+  "pack": {
+    "unit": "Mean memory characters per passage with a 20-chapter lead-in",
+    "names_and_facts": 2862,
+    "names_only": 392,
+    "matched_chapters_for_character_review": 59,
+    "character_errors_with_facts": 10,
+    "character_errors_names_only": 8
+  },
+  "repair": {
+    "unit": "Faithful deliveries on authored passages with the same DeepSeek model",
+    "authored_passages": 12,
+    "repeats": 3,
+    "configurations": 7,
+    "specialists": {"delivered": 11, "tokens": 1498379},
+    "direct": {"delivered": 36, "tokens": 16684}
+  }
+}

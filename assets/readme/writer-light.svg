@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="440" viewBox="0 0 1080 440" role="img" aria-labelledby="f2title f2desc">
+<title id="f2title">How the writer saves a name for later chapters, shown with a boatman and a lantern</title>
+<desc id="f2desc">Line illustration of a separate four-chapter scripted demonstration. In Chapter 1 the source contains 苏砚. In one response the writer drafts "The boatman Su Yan hid a letter inside an empty lantern." and reports 苏砚 → Su Yan. Python finds 苏砚 in the source passage and Su Yan in the aligned draft passage, so it stores the pair in story memory. In Chapter 4 苏砚 recurs and the harness supplies 苏砚 → Su Yan as context. In Chapter 3 the writer reported Starfall Pier, but the draft said Falling Star Ferry. Starfall Pier is not in the aligned draft passage, so the name is not saved.</desc>
+<rect x="0" y="0" width="1080" height="440" fill="#FCFBF7"/>
+<text x="40" y="46" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="26" font-weight="600">How the writer saves a name for later chapters</text>
+<text x="40" y="72" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14">A separate four-chapter scripted demonstration. The writer translates a chapter and reports its new names in the same response.</text>
+<text x="40" y="92" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14">Python stores a reported pair only after finding both phrases in an aligned passage of source and draft.</text>
+<path d="M40 108 L1040 108" stroke="#D1DBD6" stroke-width="1" fill="none"/>
+<g font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" font-weight="600">
+<text x="40" y="130" fill="#192D32">Chapter 1</text>
+<text x="352" y="130" fill="#192D32">Python check</text>
+<text x="600" y="130" fill="#192D32">Story memory</text>
+<text x="840" y="130" fill="#192D32">Chapter 4</text>
+</g>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">
+<text x="145" y="148" fill="#53696D">draft + names</text>
+<text x="352" y="148" fill="#53696D">do both phrases appear?</text>
+<text x="600" y="148" fill="#53696D">pairs that passed the check</text>
+<text x="840" y="148" fill="#53696D">苏砚 recurs in the source</text>
+</g>
+<g stroke="#007864" stroke-width="1.4" stroke-linecap="round" fill="none">
+<path d="M48 226 q8 -4 16 0 t16 0 t16 0 t16 0"/>
+<path d="M150 232 q8 -4 16 0 t16 0 t16 0"/>
+<path d="M236 226 q8 -4 16 0 t16 0 t16 0 t16 0"/>
+</g>
+<path d="M124 140 L82 238" stroke="#192D32" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M70 200 L298 196 Q272 222 190 224 Q110 224 70 200 Z" fill="#EBF3EF" stroke="#192D32" stroke-width="2" stroke-linejoin="round"/>
+<path d="M86 205 Q190 214 284 202" stroke="#192D32" stroke-width="1" fill="none"/>
+<path d="M150 199.5 C156 172 220 170 228 198 Z" fill="#FCFBF7" stroke="#192D32" stroke-width="1.8" stroke-linejoin="round"/>
+<g stroke="#53696D" stroke-width="1" fill="none">
+<path d="M162 199 C168 181 210 179 216 198"/>
+<path d="M176 185 L176 199"/>
+<path d="M189 181 L189 198.5"/>
+<path d="M202 182 L202 198.5"/>
+</g>
+<path d="M86 158 L101 147 L116 158 Z" fill="#192D32"/>
+<circle cx="101" cy="163" r="5" fill="#FCFBF7" stroke="#192D32" stroke-width="1.6"/>
+<path d="M95 169 L107 169 L109 186 L93 186 Z" fill="#192D32"/>
+<g stroke="#192D32" stroke-width="2" stroke-linecap="round" fill="none">
+<path d="M101 186 L95 199"/>
+<path d="M101 186 L107 198"/>
+<path d="M104 172 L112 168"/>
+<path d="M102 178 L107.7 178"/>
+</g>
+<g stroke="#192D32" stroke-width="1.8" stroke-linecap="round" fill="none">
+<path d="M266 198 L266 162 L280 162"/>
+<path d="M280 162 L280 166"/>
+</g>
+<rect x="275" y="166" width="10" height="3" fill="#192D32"/>
+<ellipse cx="280" cy="179" rx="10" ry="12" fill="#FCFBF7" stroke="#B64725" stroke-width="2"/>
+<path d="M274 169 Q270 179 274 189 M286 169 Q290 179 286 189" stroke="#B64725" stroke-width="1" fill="none"/>
+<rect x="276" y="175" width="8" height="6" fill="#FCFBF7" stroke="#192D32" stroke-width="1"/>
+<path d="M276 175 L280 178.5 L284 175" stroke="#192D32" stroke-width="0.9" fill="none"/>
+<rect x="275" y="190" width="10" height="3" fill="#192D32"/>
+<path d="M280 193 L280 199" stroke="#B64725" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M46 244 L40 244 L40 328 L46 328" stroke="#007864" stroke-width="1.6" fill="none"/>
+<text x="52" y="256" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Draft</text>
+<text x="52" y="276" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="16" font-style="italic">The boatman <tspan fill="#007864" font-weight="700">Su Yan</tspan> hid a letter</text>
+<text x="52" y="296" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="16" font-style="italic">inside an empty lantern.</text>
+<text x="52" y="322" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Reported name</text>
+<text x="162" y="322" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18">苏砚 &#8594; Su Yan</text>
+<path d="M312 229 L341 229" stroke="#007864" stroke-width="1.8" fill="none"/>
+<path d="M348 229 L340 224.5 L340 233.5 Z" fill="#007864"/>
+<text x="352" y="178" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">Source passage</text>
+<g stroke="#D1DBD6" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M358 199 L402 199"/>
+<path d="M472 199 L520 199"/>
+<path d="M358 259 L390 259"/>
+<path d="M482 259 L520 259"/>
+</g>
+<rect x="412" y="186" width="50" height="26" fill="#EBF3EF"/>
+<text x="437" y="205" text-anchor="middle" fill="#192D32" font-family="'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Iowan Old Style', Georgia, serif" font-size="18">苏砚</text>
+<text x="352" y="238" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">Aligned draft passage</text>
+<rect x="400" y="246" width="72" height="26" fill="#EBF3EF"/>
+<text x="436" y="265" text-anchor="middle" fill="#007864" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="17" font-weight="600">Su Yan</text>
+<g stroke="#007864" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M533 199 L540 206 L552 192"/>
+<path d="M533 259 L540 266 L552 252"/>
+</g>
+<path d="M556 199 L562 199 L562 259 L556 259" stroke="#007864" stroke-width="1.6" fill="none"/>
+<text x="352" y="298" fill="#007864" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">both found, pair stored</text>
+<path d="M562 229 L603 229" stroke="#007864" stroke-width="1.8" fill="none"/>
+<path d="M611 229 L603 224.5 L603 233.5 Z" fill="#007864"/>
+<path d="M700 178 C670 168 640 168 612 174 L612 250 C640 244 670 244 700 254 Z" fill="#FCFBF7" stroke="#192D32" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M700 178 C730 168 760 168 788 174 L788 250 C760 244 730 244 700 254 Z" fill="#FCFBF7" stroke="#192D32" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M700 178 L700 254" stroke="#192D32" stroke-width="1.2" fill="none"/>
+<g stroke="#D1DBD6" stroke-width="1.2" fill="none">
+<path d="M624 222 L690 222"/>
+<path d="M624 236 L690 236"/>
+<path d="M710 222 L776 222"/>
+<path d="M710 236 L776 236"/>
+</g>
+<text x="656" y="206" text-anchor="middle" fill="#192D32" font-family="'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Iowan Old Style', Georgia, serif" font-size="20">苏砚</text>
+<text x="744" y="205" text-anchor="middle" fill="#007864" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="18" font-weight="600">Su Yan</text>
+<path d="M788 229 L818 229 L818 273 L831 273" stroke="#007864" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+<path d="M839 273 L831 268.5 L831 277.5 Z" fill="#007864"/>
+<g stroke="#007864" stroke-width="1.4" stroke-linecap="round" fill="none">
+<path d="M866 216 q7 -3.5 14 0 t14 0 t14 0"/>
+<path d="M960 220 q7 -3.5 14 0 t14 0 t14 0 t14 0"/>
+</g>
+<path d="M913 157 L888 222" stroke="#192D32" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M880 196 L1010 193 Q996 210 948 211 Q904 211 880 196 Z" fill="#EBF3EF" stroke="#192D32" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M891 166 L900 159 L909 166 Z" fill="#192D32"/>
+<circle cx="900" cy="170" r="3.6" fill="#FCFBF7" stroke="#192D32" stroke-width="1.4"/>
+<path d="M896 174 L904 174 L905 186 L895 186 Z" fill="#192D32"/>
+<g stroke="#192D32" stroke-width="1.6" stroke-linecap="round" fill="none">
+<path d="M900 186 L896 195.5"/>
+<path d="M900 186 L904 195"/>
+<path d="M902 177 L910 174"/>
+<path d="M990 193.5 L990 170 L999 170 L999 173"/>
+</g>
+<ellipse cx="999" cy="181" rx="6" ry="8" fill="#FCFBF7" stroke="#B64725" stroke-width="1.6"/>
+<path d="M999 189 L999 193" stroke="#B64725" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+<text x="840" y="246" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Supplied by the harness</text>
+<rect x="840" y="256" width="200" height="34" fill="#EBF3EF"/>
+<text x="940" y="279" text-anchor="middle" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18">苏砚 &#8594; Su Yan</text>
+<text x="840" y="312" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">as context for Chapter 4</text>
+<path d="M40 344 L1040 344" stroke="#D1DBD6" stroke-width="1" fill="none"/>
+<text x="40" y="372" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" font-weight="600">Chapter 3</text>
+<path d="M46 384 L40 384 L40 426 L46 426" stroke="#007864" stroke-width="1.6" fill="none"/>
+<text x="52" y="398" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Reported name</text>
+<text x="162" y="398" fill="#B64725" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="17">Starfall Pier</text>
+<text x="52" y="421" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Draft said</text>
+<text x="162" y="421" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="17" font-style="italic">Falling Star Ferry</text>
+<path d="M353 389 L365 401 M365 389 L353 401" stroke="#B64725" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<text x="374" y="400" fill="#192D32" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">&#8220;Starfall Pier&#8221; is not in</text>
+<text x="374" y="418" fill="#192D32" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">the aligned draft passage</text>
+<path d="M566 396 L644 396" stroke="#B64725" stroke-width="1.8" fill="none"/>
+<path d="M646 384 L646 408" stroke="#B64725" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<text x="662" y="402" fill="#B64725" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="19" font-weight="600">Not saved</text>
+<text x="662" y="421" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">the pair never enters story memory</text>
+<g stroke="#007864" stroke-width="1.4" stroke-linecap="round" fill="none">
+<path d="M920 410 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0"/>
+<path d="M960 424 q8 -4 16 0 t16 0 t16 0 t16 0"/>
+</g>
+</svg>

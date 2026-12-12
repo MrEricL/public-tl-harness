@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="f1title f1desc">
+<title id="f1title">Story memory cut inconsistent term wording by more than half in two preregistered tests</title>
+<desc id="f1desc">Dot plot on a shared scale from 0 to 30 percent. Two preregistered no-glossary tests of DeepSeek Flash, each on a different 60-chapter block from the same three novels, measure how often the English wording of recurring terms differed from its most frequent rendering. Lower is better. In block 1, inconsistency fell from 22.17 percent with the chapter alone to 9.03 percent with story memory, a relative reduction of 59.3 percent. In block 2, it fell from 24.66 percent to 11.36 percent, a relative reduction of 53.9 percent.</desc>
+<rect x="0" y="0" width="1080" height="330" fill="#FCFBF7"/>
+<text x="40" y="50" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="28" font-weight="600">Story memory cut inconsistent term wording by more than half</text>
+<text x="40" y="80" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14">Two preregistered no-glossary tests of DeepSeek Flash, each on a different 60-chapter block from the same three novels.</text>
+<text x="40" y="101" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14">Inconsistency is how often a recurring term's English wording differed from its most frequent rendering. Lower is better.</text>
+<path d="M40 122 L1040 122" stroke="#D1DBD6" stroke-width="1" fill="none"/>
+<g stroke="#D1DBD6" stroke-width="1" fill="none">
+<path d="M300 164 L300 258"/>
+<path d="M405 164 L405 258"/>
+<path d="M510 164 L510 258"/>
+<path d="M615 164 L615 258"/>
+<path d="M720 164 L720 258"/>
+<path d="M825 164 L825 258"/>
+<path d="M930 164 L930 258"/>
+</g>
+<path d="M300 258 L930 258" stroke="#53696D" stroke-width="1" fill="none"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" fill="#53696D" text-anchor="middle">
+<text x="300" y="278" fill="#53696D">0</text>
+<text x="405" y="278" fill="#53696D">5</text>
+<text x="510" y="278" fill="#53696D">10</text>
+<text x="615" y="278" fill="#53696D">15</text>
+<text x="720" y="278" fill="#53696D">20</text>
+<text x="825" y="278" fill="#53696D">25</text>
+<text x="930" y="278" fill="#53696D">30</text>
+</g>
+<text x="284" y="278" text-anchor="end" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">Inconsistency (%)</text>
+<text x="489.63" y="152" text-anchor="middle" fill="#007864" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">With story memory</text>
+<text x="765.57" y="152" text-anchor="middle" fill="#192D32" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Chapter alone</text>
+<text x="1040" y="152" text-anchor="end" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">Relative reduction</text>
+<text x="40" y="187" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="20" font-weight="600">Block 1</text>
+<text x="40" y="206" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">60 chapters</text>
+<text x="40" y="237" fill="#192D32" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="20" font-weight="600">Block 2</text>
+<text x="40" y="256" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">60 chapters</text>
+<path d="M754.57 186 L508.63 186" stroke="#007864" stroke-width="2" fill="none"/>
+<path d="M500.63 186 L508.63 181.5 L508.63 190.5 Z" fill="#007864"/>
+<circle cx="765.57" cy="186" r="8" fill="#FCFBF7" stroke="#192D32" stroke-width="2.5"/>
+<circle cx="489.63" cy="186" r="8" fill="#007864"/>
+<path d="M806.86 236 L557.56 236" stroke="#007864" stroke-width="2" fill="none"/>
+<path d="M549.56 236 L557.56 231.5 L557.56 240.5 Z" fill="#007864"/>
+<circle cx="817.86" cy="236" r="8" fill="#FCFBF7" stroke="#192D32" stroke-width="2.5"/>
+<circle cx="538.56" cy="236" r="8" fill="#007864"/>
+<rect x="776" y="177" width="60" height="19" fill="#FCFBF7"/>
+<rect x="468" y="227" width="60" height="19" fill="#FCFBF7"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600">
+<text x="476" y="191" text-anchor="end" fill="#007864">9.03%</text>
+<text x="779" y="191" text-anchor="start" fill="#192D32">22.17%</text>
+<text x="525" y="241" text-anchor="end" fill="#007864">11.36%</text>
+<text x="832" y="241" text-anchor="start" fill="#192D32">24.66%</text>
+</g>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="700" text-anchor="end">
+<text x="1040" y="195" fill="#B64725">59.3%</text>
+<text x="1040" y="245" fill="#B64725">53.9%</text>
+</g>
+<text x="40" y="312" fill="#53696D" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13">Relative reduction is the drop in inconsistency divided by the chapter-alone rate.</text>
+<g stroke="#007864" stroke-width="1.4" stroke-linecap="round" fill="none">
+<path d="M860 304 q9 -4.5 18 0 t18 0 t18 0 t18 0"/>
+<path d="M930 316 q9 -4.5 18 0 t18 0 t18 0 t18 0 t18 0"/>
+</g>
+<path d="M968 296 q7 -3.5 14 0 t14 0 t14 0" stroke="#D1DBD6" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+</svg>

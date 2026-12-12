@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation memory for Chinese novels</title>
+<style>
+:root{--bg:#FCFBF7;--ink:#192D32;--mut:#53696D;--acc:#007864;--rust:#B64725;--line:#D1DBD6;--tint:#EBF3EF;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --zh:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}
+*{box-sizing:border-box}
+@media (prefers-color-scheme:dark){
+  :root{color-scheme:dark;--bg:#10191E;--ink:#EEF4F6;--mut:#AABEC6;--acc:#72E6BE;--rust:#FFAB7C;--line:#3A505A;--tint:#19332F}
+  body .miss mark{background:#42291F}
+}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 var(--sans);-webkit-text-size-adjust:100%}
+.wrap{max-width:880px;margin:0 auto;padding:0 clamp(18px,5vw,40px)}
+header.wrap{padding-block:32px 26px}
+.glyph{color:var(--acc);display:block;margin-bottom:26px}
+h1,h2,h3,summary{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(2.1rem,7vw,3.5rem);line-height:1.05;max-width:26ch}
+h2{font-size:clamp(1.5rem,4.2vw,2.1rem);line-height:1.15;margin-bottom:.5em}
+h3{font-size:1.15rem;margin:1.8em 0 .5em}
+p{max-width:40em}
+.lede{font:1.22rem/1.5 var(--serif);max-width:36em;margin:1em 0 0}
+.mut{color:var(--mut)} .small{font-size:.9rem}
+section{padding:56px 0;border-top:1px solid var(--line)}
+td,.val,.big,.caseno{font-variant-numeric:tabular-nums lining-nums}
+a{color:var(--acc);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px;margin:32px 0 12px}
+.stages h3{margin:0 0 .7em}
+.row{display:grid;grid-template-columns:7.4rem minmax(0,1fr) 3.4rem;align-items:center;gap:10px;margin:7px 0}
+.lab{font-size:.92rem;color:var(--mut)}
+.track{height:12px;background:var(--tint)}
+.fill{display:block;height:100%;background:var(--acc)}
+.fill.grey{background:var(--mut)} .fill.rust{background:var(--rust)}
+.val{text-align:right;font-size:.95rem}
+.cut{margin:18px 0 4px}
+.big{font:600 2.3rem/1 var(--serif);color:var(--acc);margin-right:.3em}
+.split{display:flex;gap:2px;height:8px;margin:16px 0 6px}
+.split span{display:block;height:100%}
+.teaser{font:1.08rem/1.5 var(--serif);margin-top:28px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:28px 0 6px;padding:14px 0;border-block:1px solid var(--line)}
+button,select{font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:6px 12px;min-height:40px;cursor:pointer}
+button:hover,select:hover{border-color:var(--acc)}
+.chk{display:inline-flex;gap:7px;align-items:center;font-size:.95rem}
+input[type=checkbox]{accent-color:var(--acc);width:18px;height:18px;margin:0}
+.casehead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin:26px 0 8px}
+.caseno{font:600 3rem/1 var(--serif)}
+.term{font:1.4rem var(--serif)}
+.ok{color:var(--acc)} .bad{color:var(--rust)}
+.zh{font-family:var(--zh);font-size:1.14rem;line-height:1.75}
+.prior{padding:10px 0 4px}
+.prior p{margin:.1em 0}
+mark{background:var(--tint);color:inherit;border-bottom:2px solid var(--acc);padding:0 .08em}
+.miss mark{background:#F7E6DF;border-color:var(--rust)}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 40px;margin-top:20px}
+.uses h3{margin:0}
+.uses>div>p{margin:.2em 0 .8em}
+.out{border-top:1px solid var(--line);padding:12px 0}
+.out p{margin:.25em 0}
+.tag{font-size:.85rem;color:var(--mut)}
+.st{font-size:.88rem}
+.warn{border-left:3px solid var(--rust);padding:4px 0 4px 16px;margin:28px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:baseline}
+thead th{font-weight:600;color:var(--mut);font-size:.85rem;border-bottom-color:var(--ink)}
+tbody th{font-weight:400}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+caption{caption-side:bottom;text-align:left;color:var(--mut);font-size:.88rem;padding-top:10px}
+.scroll{overflow-x:auto;margin-top:12px}
+.scroll table{min-width:560px}
+details{padding:40px 0 48px;border-top:1px solid var(--line)}
+summary{font-size:clamp(1.3rem,3.6vw,1.7rem);cursor:pointer}
+footer.wrap{padding-block:32px 64px;color:var(--mut);font-size:.88rem;border-top:1px solid var(--line)}
+@media (max-width:520px){body{font-size:16px}.row{grid-template-columns:6.3rem minmax(0,1fr) 3.2rem}.caseno{font-size:2.4rem}th,td{padding:8px 6px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <svg class="glyph" viewBox="0 0 96 44" width="96" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 28Q29 22 48 28Q67 22 86 28"/><path d="M10 28Q29 36 48 31Q67 36 86 28"/><path d="M48 28V4L64 22H48"/><path d="M4 40q6-3 12 0t12 0t12 0t12 0t12 0t12 0t12 0"/>
+  </svg>
+  <h1>Translation memory for Chinese novels</h1>
+  <p class="lede" id="lede"></p>
+  <p><a href="#cases">Explore the 40 examples</a> · <a href="https://github.com/MrEricL/public-tl-harness">View on GitHub</a></p>
+</header>
+<main class="wrap">
+  <section id="consistency" aria-labelledby="h1s">
+    <h2 id="h1s">Name consistency across chapters</h2>
+    <p>Both tests were registered in advance and ran DeepSeek Flash on the same three novels with no supplied glossary. Chapter alone translates each chapter independently. Story memory adds a separate reading step that records names and facts for the translator.</p>
+    <p class="mut">For each recurring term, I counted how often the English wording differed from its most frequent rendering. I averaged terms in each book, then weighted the three books equally. Lower is better. The comparison covers 119 matched chapter pairs.</p>
+    <div class="stages" id="stages"></div>
+    <p id="returns"></p>
+    <p class="teaser"><a id="teaser" href="#cases">Browse the 40 ambiguity cases</a></p>
+  </section>
+  <section id="cases" aria-labelledby="h2s">
+    <h2 id="h2s">When a name is an ordinary word</h2>
+    <p id="ambLede"></p>
+    <div id="ambBars" aria-label="Names wrongly inserted in ordinary sentences"></div>
+    <p class="small mut">Bars count names wrongly inserted in ordinary sentences, out of <span id="nCases"></span>.</p>
+    <p>Each of 40 invented pairs uses a Chinese term in two ways. In the name sentence it should become the chosen English name. In the ordinary sentence it keeps its everyday meaning. The earlier use shows where the name first appeared. Every sentence has four saved DeepSeek outputs. Linked memory adds an example of the term in context and changes the instructions.</p>
+    <p class="warn">In a separate test on novel excerpts, both prompts preserved 35 of 36 fixed terms.</p>
+    <div class="controls" role="group" aria-label="Case controls">
+      <button id="prev" type="button">Back</button>
+      <label class="chk" for="jump">Case <select id="jump"></select></label>
+      <button id="next" type="button">Next</button>
+      <label class="chk"><input type="checkbox" id="only"> <span id="onlyLab">Only remaining failures</span></label>
+      <label class="chk"><input type="checkbox" id="shNone"> No memory</label>
+      <label class="chk"><input type="checkbox" id="shScope"> Revised instruction</label>
+      <button id="copy" type="button">Copy case</button>
+    </div>
+    <p class="small mut" aria-live="polite"><span id="pos"></span> <span id="copyst"></span></p>
+    <div id="case"></div>
+    <h3>All four versions</h3>
+    <div class="scroll" id="ambT" tabindex="0" role="region" aria-label="Results for all four versions"></div>
+  </section>
+  <section id="cost" aria-labelledby="h3s">
+    <h2 id="h3s">Cost of a separate reading step</h2>
+    <p id="costLede"></p>
+    <div class="scroll" id="costT" tabindex="0" role="region" aria-label="Cost comparison"></div>
+    <p id="retro"></p>
+    <p class="mut small">This separate study scored 40 chapters. A blinded model judge preferred the two-call output 22 times and the one-call output 18 times. The cost estimates exclude scoring and cache discounts.</p>
+  </section>
+  <section id="reported" aria-labelledby="h4s">
+    <h2 id="h4s">Context compression and repair trials</h2>
+    <p id="repLede"></p>
+    <p class="mut small" id="repSrc"></p>
+    <div class="scroll" id="packT" tabindex="0" role="region" aria-label="Memory size trial"></div>
+    <div class="scroll" id="repT" tabindex="0" role="region" aria-label="Repair trial"></div>
+  </section>
+  <details>
+    <summary>Development runs on 15 scored chapters</summary>
+    <p class="small mut">Each row compares two setups with the same writer and reader. Rows use different models and do not rank them.</p>
+    <label class="chk" for="reader">Reader <select id="reader"></select></label>
+    <div class="scroll" id="devT" tabindex="0" role="region" aria-label="Development table"></div>
+    <h3>Whole history and memory on 75 generated chapters</h3>
+    <p id="histLede"></p>
+    <div id="histBars"></div>
+    <div class="scroll" id="histT" tabindex="0" role="region" aria-label="Whole history cost"></div>
+  </details>
+</main>
+<footer class="wrap"><a href="https://github.com/MrEricL/public-tl-harness">Source code and offline demo</a> · <a href="https://github.com/MrEricL/public-tl-harness/blob/main/docs/RESULTS.md">Results and methods</a></footer>
+<script type="application/json" id="data"><!--DATA--></script>
+<script>
+(() => {
+"use strict";
+const D=JSON.parse(document.getElementById('data').textContent),S=D.scores||{},C=D.cases||[];
+const $=id=>document.getElementById(id);
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const pct=(x,d=1)=>x==null?'n/a':(x*100).toFixed(d)+'%';
+const pts=x=>(Math.abs(x)*100).toFixed(1);
+const sg=x=>x==null?'n/a':(x<0?'\u2212':'+')+pts(x);
+const fmt=n=>n==null?'n/a':Number(n).toLocaleString('en-US');
+const usd=(x,d)=>x==null?'n/a':'$'+x.toFixed(d);
+const zh=t=>{const s=el('span','zh',t);s.lang='zh-Hans';return s};
+function bar(label,v,max,cls,text){const r=el('div','row'),t=el('span','track'),f=el('span','fill '+(cls||''));
+  f.style.width=Math.max(0,Math.min(100,(v||0)/max*100))+'%';t.append(f);r.append(el('span','lab',label),t,el('span','val',text));return r}
+function cells(tr,arr,head){arr.forEach((v,i)=>{const c=el(head||i===0?'th':'td',null,v);if(head||i===0)c.scope=head?'col':'row';tr.append(c)});return tr}
+function table(host,head,rows,cap){const t=el('table'),h=el('thead'),b=el('tbody');if(cap)t.append(el('caption',null,cap));
+  h.append(cells(el('tr'),head,true));rows.forEach(r=>b.append(cells(el('tr'),r)));t.append(h,b);host.replaceChildren(t)}
+
+const ch=S.chapters||{},s1=ch.stage1,s2=ch.stage2,stages=[['First test',s1],['Second test',s2]].filter(s=>s[1]);
+if(s1&&s2)$('lede').textContent=`In two 60-chapter tests on three novels, story memory lowered term inconsistency from ${pct(s1.chapter_alone)} to ${pct(s1.story_memory)} and from ${pct(s2.chapter_alone)} to ${pct(s2.story_memory)}.`;
+const top=Math.ceil(Math.max(...stages.map(s=>s[1].chapter_alone),.05)*20)/20;
+stages.forEach(([name,s])=>{
+  const f=el('div');f.append(el('h3',null,`${name} with ${s.paired_terms} paired terms`),
+    bar('Chapter alone',s.chapter_alone,top,'grey',pct(s.chapter_alone)),bar('Story memory',s.story_memory,top,'',pct(s.story_memory)));
+  const cut=el('p','cut');cut.append(el('span','big',pct(s.relative_cut)),'lower with story memory');f.append(cut);
+  const di=s.paired_difference_interval,ci=s.paired_cut_interval;
+  let t=`Paired decrease of ${pts(s.paired_difference)} points`;
+  if(di)t+=`, 95% interval ${pts(Math.max(...di))} to ${pts(Math.min(...di))} points`;
+  if(ci)t+=`. Relative cut interval ${pct(ci[0])} to ${pct(ci[1])}`;
+  f.append(el('p','small mut',t+'.'));
+  const [b,m,w]=s.better_same_worse||[0,0,0],sp=el('div','split');sp.setAttribute('aria-hidden','true');
+  [[b,'var(--acc)'],[m,'var(--line)'],[w,'var(--rust)']].forEach(([v,c])=>{const x=el('span');x.style.flex=String(v);x.style.background=c;sp.append(x)});
+  f.append(sp,el('p','small',`Per term ${b} better, ${m} unchanged, ${w} worse`));$('stages').append(f)});
+
+const distant=key=>stages.reduce((count,[,s])=>count+s.returns.distant[key],0);
+const total=distant('paired'),alone=distant('kept_alone'),memory=distant('kept_memory');
+$('returns').textContent=`I also checked terms that came back at least four chapters later. Exact reuse rose from ${alone}/${total} (${pct(alone/total)}) to ${memory}/${total} (${pct(memory/total)}). This follow-up counts each return separately.`;
+
+const A=S.ambiguity||{},N=C.length,chg=S.changes||{},MODES={current:'Name alone',linked:'Name + earlier usage',none:'No memory',scope:'Revised instruction'};
+const ac=A.current||{},al=A.linked||{};
+$('nCases').textContent=N;
+$('ambLede').textContent=`Both prompts kept all ${N} names in the passages where they belonged. Names wrongly inserted in ordinary sentences fell from ${ac.copied} to ${al.copied}, and cases with both uses right rose from ${ac.passed} to ${al.passed}. Linked memory fixed ${chg.gained} cases and broke ${chg.lost}.`;
+$('ambBars').append(bar('Name alone',ac.copied,N||1,'rust',String(ac.copied)),bar('With example',al.copied,N||1,'rust',String(al.copied)));
+table($('ambT'),['Version','Names kept','Wrongly inserted','Both right'],['none','current','scope','linked'].filter(k=>A[k]).map(k=>[MODES[k],`${A[k].kept} of ${N}`,`${A[k].copied} of ${N}`,`${A[k].passed} of ${N}`]));
+
+let idx=Math.max(0,Math.min(2,N-1)),only=false;const show={none:false,scope:false};
+const fails=C.map((c,i)=>c.passed===false?i:-1).filter(i=>i>=0),list=()=>only?fails:C.map((_,i)=>i);
+$('onlyLab').textContent=`Only the ${fails.length} remaining failures`;$('only').disabled=!fails.length;
+const c0=C[idx];if(c0){const a=$('teaser');a.replaceChildren(`Start with case ${idx+1}, where `,zh(c0.source),` is the name ${c0.target} in one sentence and an ordinary word in the other`)}
+function hl(tag,cls,t,term,lang){const p=el(tag,cls);if(lang)p.lang=lang;if(t==null){p.textContent='No saved output';return p}
+  const lo=t.toLowerCase(),q=(term||'').toLowerCase();let i=0,j;
+  while(q&&(j=lo.indexOf(q,i))>-1){p.append(t.slice(i,j),el('mark',null,t.slice(j,j+q.length)));i=j+q.length}
+  p.append(t.slice(i));return p}
+function fillJump(){const s=$('jump');s.replaceChildren();list().forEach(i=>{const o=el('option',null,`${i+1} ${C[i].target}`);o.value=i;s.append(o)})}
+function render(){
+  const c=C[idx],L=list(),k=L.indexOf(idx),box=$('case');box.replaceChildren();$('copyst').textContent='';if(!c)return;
+  $('jump').value=idx;$('pos').textContent=only?`Failure ${k+1} of ${L.length}, case ${idx+1} of ${N}`:`Case ${idx+1} of ${N}`;
+  const h=el('div','casehead'),term=el('span','term');term.append(zh(c.source),' \u2192 ',el('strong',null,c.target));
+  h.append(el('span','caseno',String(idx+1)),term,el('span',c.passed?'ok':'bad',c.passed?'Linked memory gets both uses right':'Linked memory still fails this case'));
+  const pr=el('div','prior');pr.append(el('p','small mut','Earlier use'),hl('p','zh',c.prior,c.source,'zh-Hans'));box.append(h,pr);
+  const g=el('div','uses');
+  [['fixed','Name use',`Should read ${c.target}`],['free','Ordinary use',`Should not read ${c.target}`]].forEach(([u,title,goal])=>{
+    const col=el('div');col.append(el('h3',null,title),el('p','small mut',goal),hl('p','zh',c[u],c.source,'zh-Hans'));
+    Object.keys(MODES).filter(m=>m==='current'||m==='linked'||show[m]).forEach(m=>{
+      const out=(c[m]||{})[u],has=c.hits[m][u],good=u==='fixed'?has:!has;
+      const o=el('div','out'+(good?'':' miss'));
+      o.append(el('div','tag',MODES[m]),hl('p',null,out,c.target),el('div','st '+(good?'ok':'bad'),has?'\u25CF Name appears':'\u25CB Name absent'));col.append(o)});
+    g.append(col)});
+  box.append(g)}
+const step=d=>{const L=list();if(!L.length)return;const k=Math.max(0,L.indexOf(idx));idx=L[(k+d+L.length)%L.length];render()};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('jump').onchange=e=>{idx=+e.target.value;render()};
+$('only').onchange=e=>{only=e.target.checked;if(only&&!fails.includes(idx)&&fails.length)idx=fails[0];fillJump();render()};
+$('shNone').onchange=e=>{show.none=e.target.checked;render()};$('shScope').onchange=e=>{show.scope=e.target.checked;render()};
+$('copy').onclick=async()=>{const c=C[idx];if(!c)return;const L=[`Case ${idx+1}  ${c.source} \u2192 ${c.target}`,c.prior,c.fixed,c.free];
+  Object.keys(MODES).forEach(m=>c[m]&&L.push(`${MODES[m]} name use  ${c[m].fixed}`,`${MODES[m]} ordinary use  ${c[m].free}`));
+  try{await navigator.clipboard.writeText(L.join('\n'));$('copyst').textContent=`Case ${idx+1} copied.`}
+  catch(e){$('copyst').textContent='This browser blocked copying here, so select the text instead.'}};
+fillJump();render();
+
+const E=S.efficiency||{},ec=E.estimated_cost||{},dl=E.delivery||[],oc=E.one_call||{},oi=oc.interval||[];
+$('costLede').textContent=`One combined call cost an estimated ${pct(ec.rate_decrease)} less per translated chapter than separate reading and writing at the test list rates, and ${pct(ec.total_decrease)} less for the run including the lead-in. The share of tracked appearances that received a memory line fell from ${pct(dl[0])} to ${pct(dl[1])}.`;
+const retro=E.chapter_alone_vs_one_call;
+$('retro').textContent=`In a follow-up comparison on ${retro.paired_terms} terms, inconsistency was ${pct(retro.baseline,2)} when the model translated each chapter alone and ${pct(retro.treatment,2)} when the writer carried names forward.`;
+table($('costT'),['Measure','Separate','One call','Change'],[
+  ['Estimated cost per translated chapter',usd(ec.two_call_rate,6),usd(ec.one_call_rate,6),`${pct(ec.rate_decrease)} lower`],
+  ['Run total including lead-in',usd(ec.two_call_total,4),usd(ec.one_call_total,4),`${pct(ec.total_decrease)} lower`],
+  ['Appearances with a memory line',pct(dl[0]),pct(dl[1]),dl.length>1?`${pts(dl[1]-dl[0])} points fewer`:'n/a'],
+  ['Name inconsistency',pct(oc.baseline),pct(oc.treatment),oi.length?`interval ${sg(oi[0])} to ${sg(oi[1])} points`:'n/a']]);
+
+const R=S.reported||{},pk=R.pack||{},rp=R.repair||{},spc=rp.specialists||{},dir=rp.direct||{};
+$('repSrc').textContent=R.source||'';
+$('repLede').textContent=`Sending names alone cut memory text by ${pct(1-pk.names_only/pk.names_and_facts,0)}. In a separate repair test, the specialist workflow used ${Math.round(spc.tokens/dir.tokens)}× the tokens of a direct prompt and delivered fewer faithful repairs.`;
+table($('packT'),['Memory contents','Characters per passage','Character errors'],
+  [['Names and facts',fmt(pk.names_and_facts),fmt(pk.character_errors_with_facts)],['Names only',fmt(pk.names_only),fmt(pk.character_errors_names_only)]],
+  `${pk.unit}. Character errors were reviewed on ${pk.matched_chapters_for_character_review} matched chapters.`);
+table($('repT'),['Approach','Faithful deliveries','Tokens'],[['Specialists',fmt(spc.delivered),fmt(spc.tokens)],['Direct',fmt(dir.delivered),fmt(dir.tokens)]],
+  `${rp.unit}. ${rp.authored_passages} authored passages, ${rp.repeats} repeats each, ${rp.configurations} configurations.`);
+
+const dev=S.development||[],readers=[...new Set(dev.map(d=>d.reader))];
+readers.forEach(r=>{const o=el('option',null,r);o.value=r;$('reader').append(o)});
+function devRender(){const r=$('reader').value;table($('devT'),['Comparison','Before','After','Change','Matched','Terms'],
+  dev.filter(d=>d.reader===r).map(d=>[d.comparison,pct(d.baseline),pct(d.treatment),sg(d.treatment-d.baseline)+' pts',fmt(d.matched),fmt(d.terms)]),
+  `Name inconsistency scored by ${r} on 15 chapters. Change is in percentage points.`)}
+$('reader').onchange=devRender;if(readers.length)devRender();
+
+const H=S.history||{},ho=H.one_call||{},ha=H.all_history||{},tmax=Math.max(ho.input_tokens||0,ha.input_tokens||0)||1,M=n=>n==null?'n/a':(n/1e6).toFixed(2)+'M';
+if(ho.input_tokens)$('histLede').textContent=`Sending the whole earlier text used ${(ha.input_tokens/ho.input_tokens).toFixed(1)} times the input tokens of one-call memory.`;
+$('histBars').append(bar('One-call memory',ho.input_tokens,tmax,'',M(ho.input_tokens)),bar('Whole history',ha.input_tokens,tmax,'grey',M(ha.input_tokens)));
+table($('histT'),['Setup','Input tokens','Observed cost','Uncached cost'],
+  [['One-call memory',fmt(ho.input_tokens),usd(ho.observed,4),usd(ho.uncached,4)],['Whole history',fmt(ha.input_tokens),usd(ha.observed,4),usd(ha.uncached,4)]],
+  'Estimated costs for 75 generated chapters. Observed cost reflects caching during the run.');
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,8 @@
 # Code map
 
-Start at the root `demo.py`, which calls
+Start with [the writer CLI](MEMORY_RUN.md) in `memory_run.py`, which passes the last verified snapshot to `OneCallWriter`. The [offline tour](../experiments/memory_study_2026_12/README.md) exercises the memory, correction and replay paths with scripted responses.
+
+For the separate full-review workflow, the root `demo.py` calls
 `agentic_translation.demo.main` → `demo.run_folder`. Follow the chapter through
 source preparation, memory, generation, and repair before reading the UI.
 The workbench calls the same folder engine.
@@ -11,6 +13,7 @@ The workbench calls the same folder engine.
 | Segment source | `segmentation.py` | Bounded passages and source positions |
 | Extract and supply memory | `unattended.py`, `story_memory.py` | Exact-quote validation, causal availability, glossary precedence, snapshots, and bounded context |
 | Call the model | `demo_provider.py`, `structured_transport.py` | Provider settings, deadlines, schema correction, receipts, and cached replay. The Codex and Claude CLI transports in `structured_transport.py` are older study tools, not a supported provider |
+| Report names while translating | `one_call.py` | Optional writer used in the [four-chapter demo](../experiments/memory_study_2026_12/demo/README.md). Checks proposed names against passages, records decisions and can show earlier uses with each remembered name. The folder and book defaults stay unchanged. |
 | Generate and align | `unattended.py` | Translation envelopes, known-name extraction, and translator-name alignment adapter |
 | Review and repair | `adaptive.py`, `agent_session.py`, `agent_repair.py` | Review coverage, exact-target edits, guards, checkpointed decisions, and budgets |
 | Check naming and structure | `qa.py`, `glossary.py`, `terminology.py` | Deterministic findings and vocabulary contracts |
@@ -31,9 +34,9 @@ introduce a second translation implementation.
 | `env_config.py`, `report.py`, `__main__.py` | `.env` key loading, HTML report rendering, and `python -m agentic_translation` |
 | `semantic_models.py`, `semantic_provider.py`, `semantic_signals.py`, `decisions/` | Optional Jev checks, off by default, used by the older live `adaptive` strategy |
 
-The public tree is the folder demo, the workbench and the book runner. Earlier
+The public tree includes the writer CLI, folder demo, workbench and book runner. Earlier
 command-line, MCP and batch tools are not in this release. Corpus preparation,
-scoring runners, private inputs and generated run folders are not distributed.
+live study runners, private inputs and generated run folders stay private. The offline scorers ship with anonymous counts or authored examples.
 
 Useful reading order:
 

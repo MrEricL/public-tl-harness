@@ -5,7 +5,7 @@ repository. It does not grant rights to third-party dependencies, material
 with a separate notice, external source texts, or translations derived from
 them.
 
-The September and November chapter studies used a private corpus. Full source
+The September, November and December chapter studies used a private corpus. Full source
 chapters, translations, personal glossaries, model requests/responses, judging
 packets, source-to-anonymous-work mappings, and generated run folders are not
 distributed. Private study runners and preparation/scoring files remain outside
@@ -17,13 +17,9 @@ and graphics, including the character-name example 伊文. This is distinct
 from distributing books, bulk corpus text, or translated chapters. No novel
 titles or identifying work slugs are included in this release.
 
-The November evidence is reported as text rather than publishing its study
-files. The existing `experiments/heldout_evidence/` bundle contains anonymous
-numeric summaries and sufficient statistics for the September result. Its
-standard-library verifier checks consistency arithmetic, costs, and judge
-coverage without source access. It contains no term identifiers, rendering
-strings, or hashes identifying private source material. Checking those
-aggregates does not independently validate model extraction or correctness.
+The November bundle in `experiments/memory_study_2026_12/original/` contains anonymous counts grouped by novel. The September bundle in `experiments/heldout_evidence/` also includes costs and judge coverage. Their standard-library verifiers check arithmetic without distributing term names, model outputs or the private source. The four-chapter memory demo uses invented examples. The 40 ambiguity pairs were authored by AI assistants for this test. Their 320 short English drafts came from DeepSeek Flash. None of the passages in that bundle came from the private novels. The December glossary replay is reported in aggregate.
+
+The December efficiency and development bundles contain anonymous term counts and aggregate usage. The offline HTML report uses those figures, the earlier November counts, two reported summaries and the 40 authored pairs. Report generation runs locally. The checkpoint and correction examples use invented chapters and scripted responses.
 
 The files in `samples/showcase/` and `samples/public_demo/` are independently
 authored for invented sample stories. Any retained small repair fixtures are authored software checks,

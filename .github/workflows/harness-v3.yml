@@ -26,10 +26,25 @@ jobs:
       - name: Check supported entry points
         run: |
           python demo.py --help
+          python -m agentic_translation.memory_run --help
           python -m agentic_translation.workbench --help
           python -m agentic_translation harness run --help
       - name: Verify historical aggregate evidence without a provider
-        run: python -I experiments/heldout_evidence/verify.py
+        run: |
+          python -I experiments/heldout_evidence/verify.py
+          python -I experiments/memory_study_2026_12/original/verify.py
+          python -I experiments/memory_study_2026_12/senses/verify.py
+          python -I experiments/memory_study_2026_12/efficiency/verify.py
+          python -I experiments/memory_study_2026_12/pilots/verify.py
+          python -m experiments.memory_study_2026_12.report --html "${{ runner.temp }}/report-site/index.html"
+          python -m experiments.memory_study_2026_12.demo --check
+          python -m experiments.memory_study_2026_12.recovery --json
+          python -m experiments.memory_study_2026_12.correction --check
+      - name: Package the standalone results page
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && matrix.python-version == '3.13' && github.repository == 'MrEricL/public-tl-harness'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/report-site
       - name: Retain test report
         if: always()
         uses: actions/upload-artifact@v4
@@ -38,3 +53,19 @@ jobs:
           path: ${{ runner.temp }}/test-results.xml
           retention-days: 14
           if-no-files-found: warn
+
+  publish-report:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'MrEricL/public-tl-harness'
+    needs: harness-v3
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency: github-pages
+    steps:
+      - name: Deploy the tested report
+        id: deployment
+        uses: actions/deploy-pages@v4

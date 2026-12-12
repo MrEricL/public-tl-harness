@@ -125,7 +125,7 @@ class BudgetedGenerator:
     def call(self, operation: str, prompt: str, schema: dict, *, max_output_tokens: int = 4096) -> dict:
         from openai import OpenAI
         from agentic_translation.showcase_providers import resolve_phase_profile
-        profile = resolve_phase_profile("deepseek", self.model, phase="translation" if operation in {"naive", "glossary_only", "memory_only", "contextual", "simple_revise", "long_context_5", "long_context_all"} else "review",
+        profile = resolve_phase_profile("deepseek", self.model, phase="translation" if operation in {"naive", "glossary_only", "memory_only", "memory_one_call", "contextual", "simple_revise", "long_context_5", "long_context_all"} else "review",
                                         max_output_tokens=max_output_tokens, request_timeout_seconds=180)
         segment_ids = schema.get("x-segment-text-envelope")
         if segment_ids is not None and (not isinstance(segment_ids,list) or not segment_ids):

@@ -4,7 +4,19 @@ Run from a source checkout with Python 3.11 or newer. The supported sample
 workflow uses an editable install; bundled samples are not promised in a
 standalone wheel installation.
 
-## Start with the folder command or local page
+## Start offline
+
+```sh
+python -m experiments.memory_study_2026_12.report
+python -m pip install -e .
+python -m experiments.memory_study_2026_12.demo
+```
+
+Open the printed local URL for saved evidence. Later runs create numbered copies. The scripted demo follows a name through four chapters. [Other offline checks](../experiments/memory_study_2026_12/README.md) simulate recovery and a correction. The [one-call writer](MEMORY_RUN.md) accepts a folder and supports independent generation, persistent name memory and cache-only replay.
+
+## Full review with the folder command or local page
+
+This path runs the separate reader, writer and guarded review. New translations use a live provider.
 
 ```bash
 python -m pip install -e .

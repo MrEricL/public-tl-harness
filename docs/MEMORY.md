@@ -55,16 +55,11 @@ an entry whose quote cannot be found. Statements framed as a character's claim
 remain provisional. A matching quote proves where the proposal came from;
 it does not independently establish a correct interpretation.
 
-A future offline adjudication pass could merge variants or correct stale
-facts with an explicit reason and citation. That “dreaming” pass is **planned,
-not built**. The saved-run audit estimated it could fix about 15 of the 51
-inconsistent renderings left in Stage 1; it did not measure an implemented
-improvement.
+## Letting the writer report names
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/memory-flow-planned-dark.svg">
-  <img alt="Chapter n on the left, chapter n+1 on the right, and four layers and one planned pass between them, bottom to top. Run record: every call, cost and edit, replayable; Python adds to it and nothing edits it. Story memory: names and facts the model proposes from chapter n, kept only if their quote is in the Chinese; one snapshot per chapter, never rewritten; by chapter 25 it held 57,000–81,000 characters, 378–523 names and about 290 facts per novel. Translator's glossary: the translator's own names, listed first; they win over memory's. Passage context, highlighted: the few lines one passage is given, with memory's part at most 3,000 characters: 392 characters of memory per passage with names only, the default, or 2,862 when facts were included. Arrows: extract from chapter n into memory, select from memory and the glossary into the passage context, write from the context into chapter n+1, record from chapter n into the run record. Dreaming is planned but not built: an offline pass that would merge variant names and settle them, sized at about 15 of the 51 inconsistent renderings left after Stage 1." src="../assets/readme/memory-flow-planned-light.svg" width="100%">
-</picture>
+The [one-call option](MEMORY_RUN.md) asks the translator for new names alongside the draft. The writer knows its own choice, but cannot supply it to earlier passages retroactively. In the aligned mode, Python requires both the source form and a whole English phrase in corresponding passages. This rejects “port” inside “porters.” It cannot establish that two co-occurring phrases refer to the same thing.
+
+The [correction prototype](../experiments/memory_study_2026_12/correction/README.md) demonstrates how a forward edit to one name can change a second term. It recomputes later requests in sequence and reuses responses only when the complete request still matches.
 
 ## Carrying memory into another installment
 
